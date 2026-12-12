@@ -1,0 +1,10 @@
+# Raw data and the local database are too large for GitHub (see README for download steps)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.virtual_documents/
