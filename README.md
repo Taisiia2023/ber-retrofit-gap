@@ -16,7 +16,7 @@ The answer can help SEAI and county councils target grants, and help retrofit co
 
 - **Source:** the public BER dataset published by SEAI (Sustainable Energy Authority of Ireland), downloaded from the BER Research Tool on the SEAI website.
 
-- **Size:** about 1,450,418 rows (one row per BER assessment) and 252 columns.
+- **Size:** 1,450,418 rows (one row per BER assessment) and 252 columns.
 
 - **Not in this repository:** the raw file is too large for GitHub. To reproduce the project, download `BERPublicsearch.txt` from SEAI and run `scripts/01_load_raw.py` (see "How to run").
 
