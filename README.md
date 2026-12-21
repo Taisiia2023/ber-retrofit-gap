@@ -34,6 +34,7 @@ python scripts/03_clean.py
 `01_load_raw.py` loads the raw file into a local DuckDB database (`data/ber.duckdb`), `02_first_look.py` prints a quick data profile, and `03_clean.py` builds the clean table `ber_clean` used for the analysis.
 
 ## 4. Key findings
+![Share of F/G homes by build period](images/fg_by_period.png)
 
  - **Older homes:** The older the home, the higher the share rated F or G. Among homes built before 1919, 43.1% are rated F or G — five times the national average (8.6%), while homes built after 2011 have almost none (0.0%).
 - **Dwelling type:** The main retrofit gap is in detached houses: 11.5% of 444,936 homes are rated F or G, which is 51,055 homes. Mid-floor apartments have the lowest share (3.1%) because they have few exposed walls, so their heat loss is small.
