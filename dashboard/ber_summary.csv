@@ -1,0 +1,1510 @@
+county,dwelling_type,period,period_order,homes,fg_homes
+Co. Dublin,Semi-detached house,1981-2000,5,29185,197
+Co. Dublin,Semi-detached house,1961-1980,4,32092,2453
+Co. Dublin,Top-floor apartment,2001-2010,6,14070,104
+Co. Dublin,Top-floor apartment,1919-1945,2,1171,472
+Co. Wicklow,Mid-terrace house,2001-2010,6,1226,1
+Co. Kildare,Detached house,2001-2010,6,4766,11
+Co. Dublin,Mid-floor apartment,1919-1945,2,1067,172
+Co. Wicklow,Semi-detached house,2001-2010,6,2260,13
+Co. Wicklow,Top-floor apartment,pre-1919,1,204,103
+Co. Louth,Detached house,1961-1980,4,2296,277
+Co. Leitrim,Detached house,1981-2000,5,1326,77
+Co. Mayo,Mid-terrace house,pre-1919,1,344,165
+Co. Dublin,Detached house,1981-2000,5,8574,114
+Co. Roscommon,Detached house,2001-2010,6,3223,21
+Co. Galway,Mid-floor apartment,2001-2010,6,1401,29
+Co. Kildare,Semi-detached house,1981-2000,5,7561,60
+Co. Kerry,Detached house,1946-1960,3,1191,437
+Co. Tipperary,Detached house,1981-2000,5,5439,134
+Co. Kildare,Detached house,1919-1945,2,680,254
+Co. Wicklow,Mid-terrace house,1919-1945,2,400,90
+Co. Galway,Semi-detached house,2011+,7,2463,0
+Co. Dublin,Mid-floor apartment,1961-1980,4,2004,161
+Co. Limerick,Semi-detached house,1961-1980,4,3384,280
+Co. Wicklow,Ground-floor apartment,2001-2010,6,806,6
+Co. Louth,Top-floor apartment,pre-1919,1,152,81
+Co. Monaghan,End of terrace house,1961-1980,4,205,18
+Co. Mayo,Semi-detached house,1961-1980,4,785,124
+Co. Longford,Mid-terrace house,2001-2010,6,397,1
+Co. Kilkenny,Mid-terrace house,2001-2010,6,814,2
+Co. Clare,Ground-floor apartment,2001-2010,6,565,4
+Co. Kilkenny,End of terrace house,2001-2010,6,525,3
+Co. Wicklow,Detached house,2011+,7,2485,0
+Co. Galway,Ground-floor apartment,pre-1919,1,70,44
+Co. Kildare,Mid-terrace house,1946-1960,3,252,55
+Co. Sligo,Mid-terrace house,1961-1980,4,286,27
+Co. Meath,Mid-terrace house,1961-1980,4,512,47
+Co. Wicklow,Semi-detached house,2011+,7,5157,0
+Co. Westmeath,Mid-terrace house,pre-1919,1,224,99
+Co. Wexford,Top-floor apartment,2001-2010,6,584,36
+Co. Wexford,End of terrace house,1981-2000,5,412,16
+Co. Laois,Mid-terrace house,1946-1960,3,246,49
+Co. Donegal,End of terrace house,1961-1980,4,342,51
+Co. Wexford,Mid-terrace house,1919-1945,2,406,163
+Co. Mayo,End of terrace house,1946-1960,3,90,40
+Co. Dublin,Maisonette,pre-1919,1,269,116
+Co. Donegal,Mid-terrace house,2001-2010,6,431,0
+Co. Tipperary,Top-floor apartment,1919-1945,2,81,52
+Co. Cavan,Mid-floor apartment,1981-2000,5,12,1
+Co. Dublin,Maisonette,1946-1960,3,185,60
+Co. Meath,Ground-floor apartment,pre-1919,1,56,32
+Co. Galway,Mid-terrace house,1981-2000,5,851,30
+Co. Clare,Top-floor apartment,1981-2000,5,390,43
+Co. Waterford,Mid-floor apartment,1981-2000,5,307,4
+Co. Carlow,Ground-floor apartment,2001-2010,6,254,6
+Co. Clare,Mid-terrace house,2011+,7,109,0
+Co. Galway,Ground-floor apartment,1919-1945,2,62,35
+Co. Galway,Top-floor apartment,1919-1945,2,79,49
+Co. Waterford,Mid-floor apartment,2011+,7,60,0
+Co. Waterford,Top-floor apartment,2011+,7,208,0
+Co. Laois,End of terrace house,1946-1960,3,61,16
+Co. Longford,Mid-terrace house,1981-2000,5,152,10
+Co. Wexford,Top-floor apartment,1961-1980,4,48,14
+Co. Sligo,Mid-terrace house,1981-2000,5,361,10
+Co. Kilkenny,Basement Dwelling,pre-1919,1,2,0
+Co. Kilkenny,Top-floor apartment,1946-1960,3,4,0
+Co. Kilkenny,Mid-floor apartment,1946-1960,3,1,0
+Co. Kerry,Ground-floor apartment,pre-1919,1,64,21
+Co. Wicklow,Ground-floor apartment,1946-1960,3,29,18
+Co. Monaghan,Semi-detached house,1919-1945,2,88,36
+Co. Wexford,End of terrace house,1946-1960,3,136,31
+Co. Wicklow,Top-floor apartment,1961-1980,4,70,22
+Co. Waterford,Ground-floor apartment,1961-1980,4,41,10
+Co. Kerry,End of terrace house,2011+,7,198,0
+Co. Galway,Top-floor apartment,2011+,7,484,0
+Co. Longford,Semi-detached house,pre-1919,1,56,26
+Co. Donegal,Ground-floor apartment,1946-1960,3,18,9
+Co. Limerick,Ground-floor apartment,2011+,7,360,0
+Co. Cavan,Top-floor apartment,1946-1960,3,10,9
+Co. Donegal,Maisonette,1961-1980,4,19,6
+Co. Donegal,Maisonette,1919-1945,2,12,11
+Co. Leitrim,Top-floor apartment,1919-1945,2,7,2
+Co. Louth,Mid-floor apartment,1946-1960,3,7,2
+Co. Leitrim,End of terrace house,pre-1919,1,37,22
+Co. Cork,Mid-floor apartment,2011+,7,1082,0
+Co. Donegal,Mid-terrace house,2011+,7,229,0
+Co. Wexford,Top-floor apartment,2011+,7,157,0
+Co. Wexford,Basement Dwelling,pre-1919,1,3,0
+Co. Wexford,Top-floor apartment,1946-1960,3,16,12
+Co. Dublin,Basement Dwelling,2011+,7,50,0
+Co. Wexford,Mid-floor apartment,2011+,7,75,0
+Co. Sligo,Maisonette,1961-1980,4,2,2
+Co. Kildare,Mid-floor apartment,pre-1919,1,16,5
+Co. Galway,Basement Dwelling,1961-1980,4,5,2
+Co. Galway,Maisonette,1946-1960,3,3,2
+Co. Meath,Maisonette,1961-1980,4,8,5
+Co. Kilkenny,Mid-floor apartment,1961-1980,4,3,0
+Co. Tipperary,Mid-floor apartment,1961-1980,4,6,3
+Co. Cavan,Basement Dwelling,1981-2000,5,2,0
+Co. Cavan,Basement Dwelling,1961-1980,4,1,0
+Co. Galway,Semi-detached house,2001-2010,6,5532,40
+Co. Dublin,Mid-terrace house,1961-1980,4,14993,625
+Co. Cork,Mid-terrace house,1946-1960,3,2239,428
+Co. Waterford,Detached house,pre-1919,1,1115,474
+Co. Tipperary,Mid-terrace house,pre-1919,1,888,389
+Co. Cork,Ground-floor apartment,1961-1980,4,460,77
+Co. Wicklow,Detached house,2001-2010,6,2877,3
+Co. Westmeath,Semi-detached house,1961-1980,4,1011,149
+Co. Louth,Mid-terrace house,1946-1960,3,655,107
+Co. Cork,Mid-terrace house,pre-1919,1,4730,1537
+Co. Monaghan,Ground-floor apartment,pre-1919,1,49,30
+Co. Laois,Semi-detached house,2001-2010,6,3763,53
+Co. Mayo,Detached house,1919-1945,2,2224,1082
+Co. Dublin,Mid-floor apartment,2001-2010,6,28862,160
+Co. Galway,Detached house,2001-2010,6,8914,59
+Co. Dublin,Semi-detached house,2011+,7,15031,1
+Co. Westmeath,Mid-terrace house,1946-1960,3,227,56
+Co. Meath,Semi-detached house,pre-1919,1,225,100
+Co. Galway,Semi-detached house,1981-2000,5,5607,240
+Co. Cavan,End of terrace house,2001-2010,6,369,2
+Co. Clare,Detached house,1919-1945,2,856,389
+Co. Monaghan,End of terrace house,2001-2010,6,236,7
+Co. Donegal,Semi-detached house,2001-2010,6,4536,14
+Co. Galway,Top-floor apartment,2001-2010,6,2185,62
+Co. Laois,Mid-terrace house,2001-2010,6,593,5
+Co. Roscommon,Detached house,2011+,7,634,0
+Co. Offaly,End of terrace house,2001-2010,6,337,3
+Co. Kerry,Mid-terrace house,2001-2010,6,1014,4
+Co. Kilkenny,Mid-floor apartment,2001-2010,6,232,4
+Co. Louth,Detached house,1919-1945,2,539,210
+Co. Wexford,Ground-floor apartment,1919-1945,2,30,15
+Co. Kilkenny,Mid-floor apartment,pre-1919,1,33,12
+Co. Louth,Top-floor apartment,1981-2000,5,302,25
+Co. Limerick,End of terrace house,1946-1960,3,470,107
+Co. Tipperary,Mid-terrace house,1961-1980,4,982,79
+Co. Cavan,Detached house,1946-1960,3,559,248
+Co. Leitrim,Mid-terrace house,2001-2010,6,408,1
+Co. Offaly,Semi-detached house,1919-1945,2,410,193
+Co. Laois,Mid-floor apartment,pre-1919,1,24,10
+Co. Laois,Top-floor apartment,pre-1919,1,86,52
+Co. Louth,Semi-detached house,1946-1960,3,396,90
+Co. Dublin,Top-floor apartment,1946-1960,3,821,266
+Co. Monaghan,Detached house,1981-2000,5,1578,28
+Co. Clare,Mid-floor apartment,pre-1919,1,46,10
+Co. Kilkenny,Mid-terrace house,1981-2000,5,401,4
+Co. Laois,Mid-terrace house,pre-1919,1,158,69
+Co. Tipperary,Semi-detached house,1919-1945,2,583,206
+Co. Kerry,Ground-floor apartment,1919-1945,2,42,19
+Co. Wexford,Mid-terrace house,2001-2010,6,1457,14
+Co. Galway,Top-floor apartment,pre-1919,1,208,148
+Co. Westmeath,Mid-terrace house,1919-1945,2,223,67
+Co. Clare,Mid-terrace house,1946-1960,3,289,55
+Co. Kilkenny,End of terrace house,1919-1945,2,147,46
+Co. Tipperary,End of terrace house,1961-1980,4,558,65
+Co. Wicklow,Maisonette,2001-2010,6,344,0
+Co. Kildare,Maisonette,pre-1919,1,31,13
+Co. Tipperary,Mid-floor apartment,2001-2010,6,183,9
+Co. Westmeath,Mid-terrace house,2001-2010,6,652,1
+Co. Mayo,End of terrace house,1919-1945,2,157,57
+Co. Laois,Maisonette,1981-2000,5,10,6
+Co. Tipperary,Ground-floor apartment,1981-2000,5,139,15
+Co. Cavan,Semi-detached house,1919-1945,2,92,38
+Co. Wexford,End of terrace house,1961-1980,4,323,46
+Co. Cavan,Mid-terrace house,pre-1919,1,193,96
+Co. Laois,Ground-floor apartment,1981-2000,5,68,0
+Co. Sligo,Semi-detached house,1946-1960,3,244,85
+Co. Donegal,Top-floor apartment,1919-1945,2,19,14
+Co. Donegal,Ground-floor apartment,1919-1945,2,15,12
+Co. Donegal,Top-floor apartment,pre-1919,1,120,88
+Co. Sligo,Mid-floor apartment,pre-1919,1,20,11
+Co. Monaghan,Semi-detached house,pre-1919,1,77,40
+Co. Laois,End of terrace house,1981-2000,5,91,10
+Co. Leitrim,Semi-detached house,1946-1960,3,47,17
+Co. Kerry,Semi-detached house,1919-1945,2,267,107
+Co. Leitrim,Mid-terrace house,1981-2000,5,63,9
+Co. Sligo,Maisonette,pre-1919,1,12,8
+Co. Clare,Ground-floor apartment,1946-1960,3,20,8
+Co. Offaly,Semi-detached house,pre-1919,1,196,105
+Co. Westmeath,Semi-detached house,pre-1919,1,200,94
+Co. Louth,Mid-floor apartment,pre-1919,1,92,26
+Co. Kilkenny,Maisonette,1961-1980,4,5,3
+Co. Westmeath,End of terrace house,1961-1980,4,137,29
+Co. Tipperary,Mid-floor apartment,1946-1960,3,14,3
+Co. Meath,Ground-floor apartment,2011+,7,775,0
+Co. Galway,Mid-floor apartment,1946-1960,3,10,1
+Co. Cavan,Mid-terrace house,2011+,7,90,0
+Co. Cavan,End of terrace house,2011+,7,137,0
+Co. Westmeath,Ground-floor apartment,1946-1960,3,22,8
+Co. Waterford,Basement Dwelling,2001-2010,6,2,0
+Co. Offaly,Mid-terrace house,2011+,7,298,0
+Co. Wexford,Ground-floor apartment,2011+,7,231,0
+Co. Mayo,Mid-floor apartment,1919-1945,2,22,12
+Co. Sligo,Semi-detached house,2011+,7,461,0
+Co. Laois,Maisonette,2011+,7,50,0
+Co. Monaghan,Mid-floor apartment,1981-2000,5,15,1
+Co. Tipperary,Top-floor apartment,2011+,7,59,0
+Co. Donegal,Mid-floor apartment,1946-1960,3,9,1
+Co. Roscommon,Ground-floor apartment,1981-2000,5,23,2
+Co. Mayo,Maisonette,1961-1980,4,13,7
+Co. Offaly,Maisonette,1919-1945,2,3,1
+Co. Wexford,Maisonette,1919-1945,2,6,3
+Co. Westmeath,Basement Dwelling,2001-2010,6,2,0
+Co. Cork,Basement Dwelling,2011+,7,13,0
+Co. Leitrim,Maisonette,1961-1980,4,3,2
+Co. Dublin,End of terrace house,1981-2000,5,7700,148
+Co. Kilkenny,Detached house,2001-2010,6,2627,5
+Co. Cork,Mid-floor apartment,1981-2000,5,1257,44
+Co. Dublin,End of terrace house,1919-1945,2,4312,1011
+Co. Wicklow,Detached house,1961-1980,4,2494,320
+Co. Cavan,Detached house,2001-2010,6,3791,38
+Co. Dublin,Top-floor apartment,1981-2000,5,6882,420
+Co. Monaghan,Semi-detached house,1981-2000,5,716,6
+Co. Cork,Semi-detached house,1961-1980,4,6066,608
+Co. Leitrim,Detached house,pre-1919,1,889,526
+Co. Mayo,Semi-detached house,1981-2000,5,2368,75
+Co. Wexford,End of terrace house,2001-2010,6,805,16
+Co. Meath,Ground-floor apartment,1981-2000,5,342,13
+Co. Dublin,Top-floor apartment,pre-1919,1,3366,1900
+Co. Kildare,Ground-floor apartment,1981-2000,5,596,62
+Co. Tipperary,Semi-detached house,2001-2010,6,4534,52
+Co. Waterford,Semi-detached house,1961-1980,4,1548,115
+Co. Wicklow,Mid-terrace house,2011+,7,1682,0
+Co. Dublin,Ground-floor apartment,1919-1945,2,1097,364
+Co. Wicklow,Detached house,1946-1960,3,565,151
+Co. Sligo,Semi-detached house,1961-1980,4,696,82
+Co. Cork,Detached house,2011+,7,7124,1
+Co. Clare,Detached house,pre-1919,1,1720,905
+Co. Waterford,Semi-detached house,2001-2010,6,3161,14
+Co. Wexford,Semi-detached house,pre-1919,1,207,99
+Co. Limerick,Mid-terrace house,1919-1945,2,1031,162
+Co. Dublin,Maisonette,1981-2000,5,1204,44
+Co. Sligo,Semi-detached house,1919-1945,2,273,100
+Co. Kilkenny,Maisonette,2001-2010,6,124,0
+Co. Kerry,Semi-detached house,2011+,7,1257,0
+Co. Galway,End of terrace house,1919-1945,2,180,76
+Co. Tipperary,Mid-terrace house,2001-2010,6,826,2
+Co. Galway,Ground-floor apartment,1981-2000,5,1177,121
+Co. Tipperary,Mid-terrace house,1919-1945,2,773,250
+Co. Louth,End of terrace house,pre-1919,1,214,99
+Co. Offaly,Mid-terrace house,1946-1960,3,209,51
+Co. Kildare,Maisonette,1919-1945,2,5,4
+Co. Clare,Ground-floor apartment,1981-2000,5,297,26
+Co. Wexford,Maisonette,1946-1960,3,2,2
+Co. Waterford,Maisonette,1981-2000,5,40,2
+Co. Donegal,Mid-floor apartment,1981-2000,5,366,14
+Co. Waterford,Top-floor apartment,1919-1945,2,42,13
+Co. Wicklow,Mid-terrace house,pre-1919,1,534,178
+Co. Waterford,Mid-terrace house,1946-1960,3,531,66
+Co. Laois,Mid-floor apartment,2001-2010,6,314,2
+Co. Sligo,Mid-terrace house,1919-1945,2,311,101
+Co. Offaly,Ground-floor apartment,1981-2000,5,115,9
+Co. Carlow,Mid-floor apartment,2001-2010,6,213,2
+Co. Meath,End of terrace house,1946-1960,3,56,12
+Co. Kerry,Ground-floor apartment,1961-1980,4,80,47
+Co. Meath,Ground-floor apartment,1946-1960,3,15,7
+Co. Carlow,Mid-terrace house,pre-1919,1,170,63
+Co. Louth,Mid-terrace house,2011+,7,1439,0
+Co. Limerick,Top-floor apartment,1961-1980,4,77,19
+Co. Waterford,Semi-detached house,pre-1919,1,224,71
+Co. Cork,Maisonette,pre-1919,1,99,45
+Co. Westmeath,End of terrace house,1946-1960,3,95,30
+Co. Galway,Top-floor apartment,1961-1980,4,161,67
+Co. Leitrim,Top-floor apartment,1981-2000,5,47,0
+Co. Laois,Mid-terrace house,1961-1980,4,302,56
+Co. Louth,Maisonette,pre-1919,1,19,8
+Co. Offaly,Ground-floor apartment,pre-1919,1,40,15
+Co. Clare,Top-floor apartment,1946-1960,3,13,8
+Co. Monaghan,Top-floor apartment,1981-2000,5,64,6
+Co. Monaghan,End of terrace house,pre-1919,1,84,47
+Co. Kerry,Top-floor apartment,1946-1960,3,30,17
+Co. Leitrim,Mid-floor apartment,1981-2000,5,17,0
+Co. Roscommon,Ground-floor apartment,1946-1960,3,13,4
+Co. Mayo,Top-floor apartment,1919-1945,2,62,22
+Co. Laois,Maisonette,2001-2010,6,67,0
+Co. Laois,Mid-floor apartment,1981-2000,5,12,3
+Co. Roscommon,Semi-detached house,2011+,7,386,0
+Co. Galway,Mid-floor apartment,1961-1980,4,46,7
+Co. Clare,Ground-floor apartment,2011+,7,90,0
+Co. Leitrim,Maisonette,2001-2010,6,47,3
+Co. Limerick,Mid-floor apartment,1919-1945,2,77,16
+Co. Clare,Ground-floor apartment,1919-1945,2,19,7
+Co. Clare,Maisonette,1919-1945,2,3,3
+Co. Sligo,End of terrace house,1946-1960,3,79,17
+Co. Mayo,Ground-floor apartment,1946-1960,3,23,10
+Co. Cavan,Mid-floor apartment,pre-1919,1,40,21
+Co. Kildare,Mid-floor apartment,1961-1980,4,16,3
+Co. Carlow,Top-floor apartment,1919-1945,2,24,13
+Co. Waterford,Top-floor apartment,1946-1960,3,14,4
+Co. Mayo,Maisonette,2011+,7,19,0
+Co. Kilkenny,Mid-floor apartment,2011+,7,110,0
+Co. Tipperary,Maisonette,1961-1980,4,7,1
+Co. Meath,Mid-floor apartment,1961-1980,4,3,2
+Co. Longford,Maisonette,2011+,7,15,0
+Co. Kildare,Basement Dwelling,pre-1919,1,1,1
+Co. Sligo,Maisonette,1946-1960,3,4,3
+Co. Limerick,Basement Dwelling,1981-2000,5,1,0
+Co. Laois,Basement Dwelling,1981-2000,5,1,0
+Co. Galway,Detached house,1981-2000,5,9728,317
+Co. Kerry,Semi-detached house,1961-1980,4,1027,158
+Co. Kerry,Maisonette,2001-2010,6,116,0
+Co. Meath,End of terrace house,2001-2010,6,1200,2
+Co. Westmeath,Detached house,1946-1960,3,678,272
+Co. Dublin,Mid-terrace house,2011+,7,14532,0
+Co. Dublin,End of terrace house,pre-1919,1,2382,873
+Co. Sligo,Semi-detached house,2001-2010,6,2197,18
+Co. Mayo,Mid-terrace house,1981-2000,5,590,33
+Co. Mayo,Top-floor apartment,1981-2000,5,282,45
+Co. Roscommon,Detached house,1919-1945,2,1104,574
+Co. Cork,Ground-floor apartment,1981-2000,5,1199,104
+Co. Wicklow,Mid-terrace house,1961-1980,4,944,47
+Co. Clare,Semi-detached house,2001-2010,6,2722,14
+Co. Waterford,Detached house,1946-1960,3,425,119
+Co. Dublin,Ground-floor apartment,pre-1919,1,3062,1465
+Co. Limerick,Detached house,2001-2010,6,3901,29
+Co. Dublin,Mid-floor apartment,1981-2000,5,10474,235
+Co. Limerick,Semi-detached house,pre-1919,1,299,126
+Co. Limerick,Semi-detached house,1981-2000,5,4923,117
+Co. Dublin,Detached house,2011+,7,5311,2
+Co. Westmeath,End of terrace house,1919-1945,2,105,46
+Co. Tipperary,Detached house,pre-1919,1,2416,1127
+Co. Tipperary,Detached house,1919-1945,2,1563,664
+Co. Wicklow,Top-floor apartment,2001-2010,6,745,10
+Co. Longford,Semi-detached house,1981-2000,5,558,45
+Co. Kilkenny,Detached house,1981-2000,5,2781,50
+Co. Mayo,Semi-detached house,1946-1960,3,302,110
+Co. Tipperary,Ground-floor apartment,1919-1945,2,49,20
+Co. Roscommon,Semi-detached house,1981-2000,5,689,85
+Co. Clare,Detached house,2011+,7,1674,1
+Co. Cork,Ground-floor apartment,1919-1945,2,193,95
+Co. Leitrim,Detached house,1919-1945,2,441,246
+Co. Wicklow,Semi-detached house,1961-1980,4,2263,178
+Co. Cavan,Mid-terrace house,2001-2010,6,587,1
+Co. Galway,Ground-floor apartment,1961-1980,4,201,89
+Co. Waterford,End of terrace house,pre-1919,1,349,146
+Co. Clare,Detached house,1946-1960,3,585,231
+Co. Galway,Detached house,2011+,7,3581,2
+Co. Wexford,Detached house,pre-1919,1,1745,827
+Co. Meath,Top-floor apartment,1919-1945,2,18,14
+Co. Sligo,Top-floor apartment,1981-2000,5,167,12
+Co. Monaghan,Ground-floor apartment,2001-2010,6,177,0
+Co. Cork,Ground-floor apartment,1946-1960,3,189,42
+Co. Offaly,Mid-terrace house,pre-1919,1,199,86
+Co. Kildare,Ground-floor apartment,1946-1960,3,33,19
+Co. Kildare,End of terrace house,1981-2000,5,303,11
+Co. Wexford,Top-floor apartment,1981-2000,5,331,35
+Co. Cavan,Mid-floor apartment,2001-2010,6,291,6
+Co. Leitrim,Mid-terrace house,pre-1919,1,79,48
+Co. Wexford,Top-floor apartment,pre-1919,1,169,102
+Co. Kerry,End of terrace house,1946-1960,3,134,27
+Co. Mayo,Maisonette,pre-1919,1,32,18
+Co. Waterford,Top-floor apartment,1981-2000,5,423,26
+Co. Waterford,Basement Dwelling,pre-1919,1,18,1
+Co. Meath,Mid-terrace house,2011+,7,2683,0
+Co. Cork,Mid-floor apartment,pre-1919,1,861,309
+Co. Galway,Mid-terrace house,1946-1960,3,355,82
+Co. Roscommon,End of terrace house,2001-2010,6,294,4
+Co. Carlow,Mid-floor apartment,pre-1919,1,28,15
+Co. Limerick,Mid-terrace house,2011+,7,745,0
+Co. Louth,Ground-floor apartment,1961-1980,4,43,12
+Co. Waterford,Ground-floor apartment,2011+,7,247,0
+Co. Roscommon,Mid-terrace house,1981-2000,5,73,1
+Co. Laois,Ground-floor apartment,pre-1919,1,41,18
+Co. Sligo,Ground-floor apartment,2011+,7,82,0
+Co. Louth,Mid-floor apartment,1919-1945,2,26,5
+Co. Meath,Mid-floor apartment,pre-1919,1,19,9
+Co. Mayo,Mid-terrace house,1946-1960,3,164,38
+Co. Clare,Mid-floor apartment,1981-2000,5,175,14
+Co. Laois,End of terrace house,1919-1945,2,54,20
+Co. Leitrim,Semi-detached house,pre-1919,1,54,33
+Co. Donegal,Maisonette,pre-1919,1,51,35
+Co. Kildare,Top-floor apartment,1961-1980,4,80,39
+Co. Carlow,Maisonette,pre-1919,1,12,7
+Co. Longford,End of terrace house,1946-1960,3,30,7
+Co. Limerick,Maisonette,1961-1980,4,53,4
+Co. Clare,Mid-floor apartment,1919-1945,2,2,1
+Co. Dublin,Basement Dwelling,1919-1945,2,20,10
+Co. Wexford,Maisonette,2011+,7,139,2
+Co. Longford,End of terrace house,pre-1919,1,26,13
+Co. Longford,Ground-floor apartment,1946-1960,3,4,2
+Co. Louth,Maisonette,1961-1980,4,5,1
+Co. Cavan,Maisonette,1961-1980,4,5,1
+Co. Longford,Semi-detached house,2011+,7,389,0
+Co. Offaly,Mid-floor apartment,pre-1919,1,39,13
+Co. Sligo,Mid-floor apartment,1919-1945,2,11,3
+Co. Carlow,Ground-floor apartment,2011+,7,35,0
+Co. Longford,Top-floor apartment,2011+,7,2,0
+Co. Carlow,Maisonette,1961-1980,4,3,1
+Co. Longford,Mid-terrace house,2011+,7,658,0
+Co. Westmeath,Maisonette,2011+,7,78,0
+Co. Leitrim,Top-floor apartment,1961-1980,4,3,1
+Co. Galway,Basement Dwelling,1919-1945,2,1,0
+Co. Meath,Basement Dwelling,1981-2000,5,1,0
+Co. Kerry,Basement Dwelling,1946-1960,3,1,0
+Co. Sligo,Basement Dwelling,1961-1980,4,1,1
+Co. Roscommon,Maisonette,1961-1980,4,4,2
+Co. Carlow,Maisonette,1946-1960,3,2,0
+Co. Kilkenny,Maisonette,1946-1960,3,1,1
+Co. Carlow,Mid-floor apartment,1961-1980,4,1,0
+Co. Kerry,Detached house,1961-1980,4,3990,615
+Co. Dublin,Mid-terrace house,1946-1960,3,10831,1388
+Co. Westmeath,Detached house,1981-2000,5,2971,119
+Co. Kildare,Mid-terrace house,2011+,7,2886,0
+Co. Dublin,Detached house,2001-2010,6,5091,11
+Co. Tipperary,Semi-detached house,pre-1919,1,362,163
+Co. Louth,Semi-detached house,2001-2010,6,3609,0
+Co. Meath,Detached house,1981-2000,5,5597,60
+Co. Cavan,Semi-detached house,2001-2010,6,3112,25
+Co. Mayo,End of terrace house,pre-1919,1,125,62
+Co. Leitrim,Detached house,2001-2010,6,2322,40
+Co. Donegal,Semi-detached house,1981-2000,5,2843,84
+Co. Laois,Detached house,1981-2000,5,2336,82
+Co. Monaghan,Detached house,2001-2010,6,1567,4
+Co. Leitrim,Detached house,1961-1980,4,738,142
+Co. Kerry,Semi-detached house,1946-1960,3,316,79
+Co. Monaghan,Detached house,1961-1980,4,1243,155
+Co. Wexford,Semi-detached house,1961-1980,4,1005,164
+Co. Kerry,Ground-floor apartment,2001-2010,6,554,6
+Co. Wicklow,End of terrace house,1919-1945,2,159,43
+Co. Laois,Detached house,1961-1980,4,1257,210
+Co. Offaly,Semi-detached house,2001-2010,6,2467,66
+Co. Waterford,End of terrace house,2001-2010,6,621,3
+Co. Cavan,Ground-floor apartment,1981-2000,5,104,10
+Co. Carlow,Detached house,2001-2010,6,2000,17
+Co. Longford,Semi-detached house,2001-2010,6,1628,3
+Co. Kilkenny,Mid-terrace house,1946-1960,3,308,47
+Co. Galway,Detached house,1946-1960,3,1884,756
+Co. Carlow,Semi-detached house,2011+,7,925,0
+Co. Limerick,Detached house,1946-1960,3,1183,411
+Co. Kilkenny,End of terrace house,pre-1919,1,157,60
+Co. Kildare,Mid-terrace house,1961-1980,4,1039,66
+Co. Wexford,Mid-terrace house,1961-1980,4,503,60
+Co. Galway,Top-floor apartment,1981-2000,5,1314,86
+Co. Offaly,Mid-floor apartment,1981-2000,5,59,3
+Co. Meath,Detached house,pre-1919,1,1344,543
+Co. Kildare,Semi-detached house,1946-1960,3,690,172
+Co. Louth,Mid-floor apartment,2001-2010,6,581,0
+Co. Mayo,Mid-floor apartment,pre-1919,1,33,12
+Co. Galway,Semi-detached house,1946-1960,3,498,135
+Co. Wexford,Top-floor apartment,1919-1945,2,29,22
+Co. Cork,Mid-floor apartment,1946-1960,3,59,17
+Co. Tipperary,Mid-floor apartment,1981-2000,5,139,13
+Co. Leitrim,Detached house,1946-1960,3,292,149
+Co. Waterford,Ground-floor apartment,2001-2010,6,501,14
+Co. Roscommon,Mid-terrace house,1961-1980,4,23,5
+Co. Wexford,Mid-floor apartment,1981-2000,5,118,8
+Co. Waterford,Maisonette,pre-1919,1,40,24
+Co. Wexford,End of terrace house,2011+,7,743,0
+Co. Laois,Maisonette,1919-1945,2,4,3
+Co. Kilkenny,End of terrace house,2011+,7,330,0
+Co. Leitrim,End of terrace house,1981-2000,5,52,7
+Co. Mayo,Ground-floor apartment,pre-1919,1,59,17
+Co. Cavan,Mid-terrace house,1946-1960,3,92,29
+Co. Cork,Maisonette,2011+,7,402,0
+Co. Cavan,Maisonette,1946-1960,3,1,0
+Co. Offaly,End of terrace house,2011+,7,261,0
+Co. Longford,Maisonette,pre-1919,1,4,4
+Co. Carlow,Mid-floor apartment,1946-1960,3,10,8
+Co. Leitrim,Semi-detached house,2011+,7,133,0
+Co. Westmeath,Ground-floor apartment,2011+,7,165,0
+Co. Roscommon,Ground-floor apartment,2011+,7,17,0
+Co. Kildare,Ground-floor apartment,1919-1945,2,33,21
+Co. Clare,Mid-floor apartment,2011+,7,26,0
+Co. Galway,Basement Dwelling,1981-2000,5,7,0
+Co. Offaly,Mid-floor apartment,2011+,7,5,0
+Co. Cavan,Ground-floor apartment,1919-1945,2,9,2
+Co. Longford,Maisonette,1961-1980,4,2,1
+Co. Roscommon,Mid-floor apartment,1919-1945,2,5,2
+Co. Monaghan,Mid-floor apartment,1919-1945,2,7,2
+Co. Tipperary,Maisonette,1946-1960,3,5,1
+Co. Clare,Maisonette,1946-1960,3,2,0
+Co. Wexford,Basement Dwelling,1946-1960,3,1,0
+Co. Kildare,Mid-floor apartment,1946-1960,3,3,2
+Co. Tipperary,Basement Dwelling,2001-2010,6,1,0
+Co. Waterford,Semi-detached house,1981-2000,5,3502,74
+Co. Limerick,Detached house,1981-2000,5,5593,100
+Co. Dublin,Detached house,1946-1960,3,2864,593
+Co. Dublin,Ground-floor apartment,1961-1980,4,2357,349
+Co. Laois,Ground-floor apartment,2001-2010,6,406,8
+Co. Wexford,Detached house,2001-2010,6,7437,53
+Co. Wicklow,Maisonette,pre-1919,1,38,19
+Co. Cavan,Detached house,1981-2000,5,2407,99
+Co. Carlow,Semi-detached house,1981-2000,5,1363,42
+Co. Meath,Detached house,1961-1980,4,3590,475
+Co. Meath,Detached house,1946-1960,3,851,317
+Co. Wexford,Semi-detached house,1981-2000,5,2641,57
+Co. Mayo,Detached house,1961-1980,4,3457,529
+Co. Cork,End of terrace house,2001-2010,6,3727,18
+Co. Mayo,Semi-detached house,2001-2010,6,3052,14
+Co. Cavan,Semi-detached house,1981-2000,5,764,45
+Co. Louth,Mid-terrace house,1981-2000,5,896,5
+Co. Kerry,End of terrace house,2001-2010,6,630,9
+Co. Louth,Mid-terrace house,1961-1980,4,1164,61
+Co. Offaly,Detached house,1946-1960,3,528,181
+Co. Dublin,Semi-detached house,1946-1960,3,13697,1975
+Co. Cork,Detached house,1919-1945,2,3124,1248
+Co. Meath,Detached house,2011+,7,3636,0
+Co. Offaly,Top-floor apartment,1981-2000,5,144,19
+Co. Clare,Semi-detached house,1981-2000,5,2270,66
+Co. Monaghan,Mid-floor apartment,2001-2010,6,126,5
+Co. Wexford,Semi-detached house,2001-2010,6,3922,67
+Co. Cavan,Detached house,2011+,7,773,3
+Co. Meath,Mid-floor apartment,2001-2010,6,888,6
+Co. Limerick,Semi-detached house,1946-1960,3,1017,211
+Co. Wicklow,End of terrace house,1946-1960,3,141,30
+Co. Kildare,Semi-detached house,1919-1945,2,519,176
+Co. Galway,Detached house,1919-1945,2,2103,955
+Co. Cork,Maisonette,2001-2010,6,598,5
+Co. Cork,Ground-floor apartment,pre-1919,1,690,365
+Co. Clare,Mid-floor apartment,2001-2010,6,247,8
+Co. Kerry,Detached house,pre-1919,1,1370,661
+Co. Cork,Mid-floor apartment,1919-1945,2,214,68
+Co. Laois,Top-floor apartment,1981-2000,5,73,8
+Co. Tipperary,End of terrace house,pre-1919,1,233,113
+Co. Wexford,End of terrace house,pre-1919,1,263,134
+Co. Galway,Semi-detached house,1919-1945,2,441,177
+Co. Mayo,Top-floor apartment,2001-2010,6,730,34
+Co. Cavan,Detached house,pre-1919,1,992,509
+Co. Louth,Mid-floor apartment,1981-2000,5,229,4
+Co. Kilkenny,Top-floor apartment,1981-2000,5,126,11
+Co. Donegal,Mid-terrace house,1961-1980,4,663,50
+Co. Kerry,Ground-floor apartment,1946-1960,3,43,21
+Co. Mayo,End of terrace house,1961-1980,4,211,59
+Co. Donegal,Mid-terrace house,1981-2000,5,417,4
+Co. Mayo,Semi-detached house,1919-1945,2,266,114
+Co. Sligo,Ground-floor apartment,1981-2000,5,133,6
+Co. Kerry,Semi-detached house,pre-1919,1,171,89
+Co. Offaly,End of terrace house,1961-1980,4,98,38
+Co. Sligo,Mid-floor apartment,2001-2010,6,524,6
+Co. Wexford,Ground-floor apartment,1946-1960,3,27,10
+Co. Offaly,End of terrace house,1946-1960,3,93,36
+Co. Roscommon,Semi-detached house,pre-1919,1,78,42
+Co. Roscommon,Semi-detached house,1919-1945,2,126,60
+Co. Leitrim,Top-floor apartment,pre-1919,1,33,20
+Co. Wicklow,Basement Dwelling,1919-1945,2,3,0
+Co. Galway,Maisonette,1961-1980,4,21,10
+Co. Westmeath,Maisonette,1919-1945,2,3,2
+Co. Sligo,Maisonette,1981-2000,5,72,5
+Co. Limerick,Basement Dwelling,pre-1919,1,17,6
+Co. Clare,Maisonette,1981-2000,5,47,5
+Co. Kerry,Maisonette,1946-1960,3,3,3
+Co. Clare,Top-floor apartment,1961-1980,4,90,35
+Co. Leitrim,Mid-terrace house,1961-1980,4,49,12
+Co. Wicklow,Mid-floor apartment,1946-1960,3,6,0
+Co. Longford,Ground-floor apartment,pre-1919,1,29,7
+Co. Cavan,Ground-floor apartment,1946-1960,3,8,4
+Co. Donegal,Mid-floor apartment,1919-1945,2,11,5
+Co. Kilkenny,Semi-detached house,2011+,7,1134,0
+Co. Kerry,End of terrace house,1919-1945,2,154,53
+Co. Leitrim,End of terrace house,1961-1980,4,38,11
+Co. Kilkenny,Top-floor apartment,2011+,7,159,0
+Co. Cork,Basement Dwelling,2001-2010,6,8,0
+Co. Donegal,Top-floor apartment,1946-1960,3,24,12
+Co. Laois,Ground-floor apartment,1919-1945,2,17,7
+Co. Dublin,Basement Dwelling,1981-2000,5,21,3
+Co. Longford,Top-floor apartment,1946-1960,3,5,2
+Co. Roscommon,End of terrace house,1981-2000,5,52,10
+Co. Waterford,Ground-floor apartment,1919-1945,2,31,5
+Co. Galway,Mid-floor apartment,1919-1945,2,15,11
+Co. Wicklow,Mid-floor apartment,2011+,7,721,0
+Co. Roscommon,Mid-floor apartment,pre-1919,1,6,2
+Co. Roscommon,Top-floor apartment,2011+,7,7,0
+Co. Monaghan,Top-floor apartment,2011+,7,22,0
+Co. Tipperary,Ground-floor apartment,1946-1960,3,27,12
+Co. Tipperary,Mid-floor apartment,2011+,7,11,0
+Co. Longford,Ground-floor apartment,2011+,7,10,0
+Co. Wexford,Mid-floor apartment,1946-1960,3,10,8
+Co. Wexford,Basement Dwelling,2011+,7,19,0
+Co. Monaghan,Mid-floor apartment,1946-1960,3,1,1
+Co. Wicklow,Basement Dwelling,pre-1919,1,7,3
+Co. Westmeath,Maisonette,1961-1980,4,6,4
+Co. Kilkenny,Maisonette,1919-1945,2,2,2
+Co. Leitrim,Mid-floor apartment,1946-1960,3,2,0
+Co. Waterford,Mid-floor apartment,1946-1960,3,3,1
+Co. Donegal,Maisonette,1946-1960,3,9,7
+Co. Cavan,Maisonette,1919-1945,2,1,0
+Co. Leitrim,Maisonette,1946-1960,3,1,0
+Co. Kildare,Basement Dwelling,1981-2000,5,1,1
+Co. Offaly,Maisonette,1961-1980,4,1,1
+Co. Kilkenny,Basement Dwelling,1981-2000,5,1,0
+Co. Mayo,Basement Dwelling,1946-1960,3,1,1
+Co. Tipperary,Basement Dwelling,1961-1980,4,1,0
+Co. Wexford,Basement Dwelling,1961-1980,4,1,0
+Co. Cork,Top-floor apartment,2001-2010,6,2887,47
+Co. Wicklow,Detached house,1981-2000,5,4822,101
+Co. Wicklow,End of terrace house,2001-2010,6,618,1
+Co. Clare,Detached house,1981-2000,5,4536,104
+Co. Sligo,Ground-floor apartment,2001-2010,6,634,13
+Co. Kerry,Detached house,2001-2010,6,6047,47
+Co. Roscommon,Semi-detached house,1961-1980,4,240,58
+Co. Kerry,Semi-detached house,2001-2010,6,4001,66
+Co. Cavan,Semi-detached house,1961-1980,4,270,57
+Co. Kildare,Detached house,1946-1960,3,673,208
+Co. Offaly,Detached house,pre-1919,1,706,317
+Co. Dublin,Maisonette,1961-1980,4,261,60
+Co. Clare,Detached house,2001-2010,6,3974,20
+Co. Kilkenny,Detached house,pre-1919,1,1206,525
+Co. Clare,Detached house,1961-1980,4,2279,354
+Co. Louth,Semi-detached house,1981-2000,5,2620,19
+Co. Tipperary,Detached house,2011+,7,1524,1
+Co. Cork,Mid-terrace house,1919-1945,2,2182,549
+Co. Laois,Detached house,pre-1919,1,783,370
+Co. Dublin,Ground-floor apartment,2011+,7,10670,2
+Co. Clare,End of terrace house,1961-1980,4,626,113
+Co. Louth,Mid-terrace house,2001-2010,6,1469,1
+Co. Wexford,Mid-terrace house,pre-1919,1,930,478
+Co. Cork,Mid-floor apartment,2001-2010,6,3270,32
+Co. Monaghan,Mid-terrace house,1981-2000,5,153,6
+Co. Limerick,Ground-floor apartment,2001-2010,6,1482,6
+Co. Galway,End of terrace house,1981-2000,5,553,78
+Co. Kildare,Top-floor apartment,pre-1919,1,121,66
+Co. Waterford,Mid-terrace house,1981-2000,5,865,29
+Co. Wicklow,Detached house,1919-1945,2,798,283
+Co. Cork,Maisonette,1981-2000,5,245,12
+Co. Galway,Semi-detached house,pre-1919,1,244,117
+Co. Wicklow,Ground-floor apartment,2011+,7,836,0
+Co. Kildare,Mid-terrace house,pre-1919,1,274,112
+Co. Donegal,Ground-floor apartment,1981-2000,5,294,44
+Co. Cavan,Detached house,1919-1945,2,492,256
+Co. Carlow,Mid-terrace house,1961-1980,4,256,17
+Co. Kerry,Top-floor apartment,1919-1945,2,61,40
+Co. Laois,Ground-floor apartment,1961-1980,4,22,6
+Co. Mayo,End of terrace house,2001-2010,6,465,12
+Co. Monaghan,Mid-terrace house,pre-1919,1,279,123
+Co. Offaly,Mid-terrace house,2001-2010,6,573,2
+Co. Monaghan,End of terrace house,1946-1960,3,78,18
+Co. Limerick,Maisonette,2001-2010,6,358,0
+Co. Wexford,Semi-detached house,1946-1960,3,284,80
+Co. Monaghan,Basement Dwelling,pre-1919,1,4,1
+Co. Longford,Top-floor apartment,2001-2010,6,256,15
+Co. Carlow,End of terrace house,1919-1945,2,73,19
+Co. Roscommon,Ground-floor apartment,1961-1980,4,16,7
+Co. Kildare,Semi-detached house,pre-1919,1,189,73
+Co. Westmeath,Ground-floor apartment,1961-1980,4,45,13
+Co. Longford,Ground-floor apartment,1919-1945,2,5,3
+Co. Wicklow,Ground-floor apartment,1961-1980,4,76,23
+Co. Donegal,End of terrace house,1981-2000,5,345,24
+Co. Mayo,Semi-detached house,2011+,7,765,0
+Co. Kerry,Top-floor apartment,pre-1919,1,123,68
+Co. Kerry,End of terrace house,1981-2000,5,278,36
+Co. Carlow,Top-floor apartment,pre-1919,1,78,37
+Co. Limerick,Maisonette,1981-2000,5,197,4
+Co. Cavan,Mid-terrace house,1919-1945,2,91,45
+Co. Wexford,Mid-floor apartment,1961-1980,4,6,5
+Co. Laois,Mid-terrace house,1919-1945,2,158,53
+Co. Sligo,End of terrace house,1961-1980,4,154,26
+Co. Galway,Mid-floor apartment,pre-1919,1,75,42
+Co. Waterford,Maisonette,2001-2010,6,68,3
+Co. Kerry,Maisonette,1961-1980,4,9,1
+Co. Donegal,Top-floor apartment,1961-1980,4,29,16
+Co. Mayo,Maisonette,1919-1945,2,10,5
+Co. Cavan,Top-floor apartment,1981-2000,5,117,21
+Co. Kerry,Mid-floor apartment,1919-1945,2,22,9
+Co. Wicklow,Top-floor apartment,1981-2000,5,274,21
+Co. Wicklow,Mid-floor apartment,pre-1919,1,64,25
+Co. Leitrim,Ground-floor apartment,2011+,7,21,0
+Co. Kildare,End of terrace house,pre-1919,1,74,24
+Co. Kildare,Maisonette,1961-1980,4,8,3
+Co. Cavan,Mid-floor apartment,1961-1980,4,5,0
+Co. Mayo,Top-floor apartment,1961-1980,4,58,33
+Co. Donegal,End of terrace house,2011+,7,221,0
+Co. Donegal,Basement Dwelling,pre-1919,1,2,2
+Co. Dublin,Basement Dwelling,1961-1980,4,4,1
+Co. Louth,Mid-floor apartment,2011+,7,486,0
+Co. Offaly,Ground-floor apartment,2011+,7,60,0
+Co. Donegal,Mid-floor apartment,2011+,7,25,0
+Co. Tipperary,Mid-terrace house,2011+,7,402,0
+Co. Limerick,Maisonette,1946-1960,3,21,5
+Co. Kildare,Basement Dwelling,2011+,7,33,0
+Co. Longford,End of terrace house,2011+,7,177,0
+Co. Galway,Basement Dwelling,2011+,7,1,0
+Co. Cavan,Maisonette,2011+,7,26,0
+Co. Waterford,Maisonette,2011+,7,26,0
+Co. Westmeath,Basement Dwelling,2011+,7,6,0
+Co. Kilkenny,Ground-floor apartment,1946-1960,3,9,4
+Co. Wicklow,Mid-floor apartment,1961-1980,4,6,2
+Co. Sligo,Top-floor apartment,1961-1980,4,5,2
+Co. Dublin,Detached house,1961-1980,4,9340,911
+Co. Meath,Mid-terrace house,1946-1960,3,145,28
+Co. Cork,End of terrace house,pre-1919,1,1328,602
+Co. Kildare,Semi-detached house,2011+,7,9994,0
+Co. Kildare,Detached house,1961-1980,4,3219,379
+Co. Dublin,Detached house,1919-1945,2,2009,519
+Co. Wexford,Detached house,2011+,7,2770,5
+Co. Mayo,End of terrace house,1981-2000,5,472,50
+Co. Mayo,Detached house,2001-2010,6,5013,48
+Co. Cork,Mid-terrace house,2001-2010,6,5561,9
+Co. Louth,Mid-terrace house,pre-1919,1,698,253
+Co. Kerry,Detached house,1981-2000,5,6432,214
+Co. Dublin,End of terrace house,1946-1960,3,5541,1274
+Co. Meath,Mid-floor apartment,1981-2000,5,68,0
+Co. Laois,End of terrace house,2001-2010,6,371,4
+Co. Galway,Mid-terrace house,1961-1980,4,819,77
+Co. Dublin,Maisonette,2001-2010,6,3429,14
+Co. Carlow,Detached house,2011+,7,678,0
+Co. Meath,Top-floor apartment,2001-2010,6,1325,27
+Co. Limerick,Mid-terrace house,1981-2000,5,1093,18
+Co. Wicklow,Semi-detached house,1919-1945,2,656,168
+Co. Tipperary,Top-floor apartment,2001-2010,6,379,29
+Co. Monaghan,Mid-terrace house,1919-1945,2,157,44
+Co. Sligo,Mid-terrace house,pre-1919,1,251,104
+Co. Cavan,Mid-terrace house,1981-2000,5,286,11
+Co. Tipperary,Top-floor apartment,pre-1919,1,246,170
+Co. Cork,Mid-terrace house,1981-2000,5,4212,69
+Co. Leitrim,Ground-floor apartment,2001-2010,6,224,4
+Co. Louth,Ground-floor apartment,2001-2010,6,699,2
+Co. Cavan,Semi-detached house,pre-1919,1,99,60
+Co. Carlow,Ground-floor apartment,1981-2000,5,130,12
+Co. Waterford,Ground-floor apartment,pre-1919,1,173,58
+Co. Offaly,Maisonette,2001-2010,6,79,2
+Co. Waterford,Mid-terrace house,1919-1945,2,849,187
+Co. Westmeath,Mid-floor apartment,2001-2010,6,619,6
+Co. Galway,Maisonette,1981-2000,5,423,13
+Co. Clare,Semi-detached house,1961-1980,4,994,132
+Co. Donegal,Semi-detached house,1946-1960,3,339,120
+Co. Kilkenny,End of terrace house,1961-1980,4,209,17
+Co. Wicklow,End of terrace house,1961-1980,4,628,76
+Co. Offaly,End of terrace house,pre-1919,1,101,54
+Co. Leitrim,Semi-detached house,2001-2010,6,1211,40
+Co. Limerick,Top-floor apartment,1919-1945,2,69,27
+Co. Offaly,Mid-terrace house,1981-2000,5,204,14
+Co. Cavan,Mid-terrace house,1961-1980,4,162,21
+Co. Clare,Semi-detached house,1946-1960,3,206,63
+Co. Kerry,Mid-floor apartment,1981-2000,5,235,8
+Co. Longford,Semi-detached house,1919-1945,2,46,24
+Co. Wexford,Mid-floor apartment,2001-2010,6,549,9
+Co. Kerry,Mid-terrace house,1961-1980,4,608,73
+Co. Kildare,Mid-floor apartment,1981-2000,5,110,2
+Co. Waterford,End of terrace house,1946-1960,3,187,28
+Co. Carlow,Semi-detached house,pre-1919,1,134,62
+Co. Kilkenny,Ground-floor apartment,2011+,7,217,0
+Co. Sligo,Top-floor apartment,pre-1919,1,41,21
+Co. Louth,End of terrace house,2011+,7,1278,0
+Co. Tipperary,Mid-floor apartment,pre-1919,1,99,44
+Co. Kilkenny,Maisonette,1981-2000,5,45,7
+Co. Monaghan,End of terrace house,1981-2000,5,116,1
+Co. Cavan,End of terrace house,1961-1980,4,87,23
+Co. Kildare,Ground-floor apartment,1961-1980,4,103,41
+Co. Roscommon,Ground-floor apartment,pre-1919,1,27,16
+Co. Donegal,Maisonette,1981-2000,5,47,10
+Co. Limerick,Basement Dwelling,1919-1945,2,5,2
+Co. Westmeath,End of terrace house,2011+,7,450,0
+Co. Limerick,Mid-floor apartment,1946-1960,3,20,3
+Co. Carlow,Semi-detached house,1919-1945,2,180,46
+Co. Leitrim,Maisonette,pre-1919,1,14,13
+Co. Donegal,Ground-floor apartment,pre-1919,1,59,36
+Co. Leitrim,Basement Dwelling,pre-1919,1,1,1
+Co. Donegal,Basement Dwelling,2001-2010,6,18,0
+Co. Kerry,Maisonette,pre-1919,1,27,19
+Co. Cork,Maisonette,1946-1960,3,23,6
+Co. Tipperary,Maisonette,1919-1945,2,5,2
+Co. Sligo,Ground-floor apartment,pre-1919,1,28,12
+Co. Cork,Maisonette,1919-1945,2,26,11
+Co. Meath,Basement Dwelling,2001-2010,6,1,0
+Co. Wicklow,Maisonette,2011+,7,474,0
+Co. Kerry,Mid-floor apartment,1946-1960,3,14,8
+Co. Carlow,Ground-floor apartment,1946-1960,3,8,2
+Co. Roscommon,Maisonette,2011+,7,9,0
+Co. Longford,Mid-floor apartment,1981-2000,5,18,0
+Co. Mayo,Mid-floor apartment,2011+,7,6,0
+Co. Carlow,Mid-floor apartment,1919-1945,2,5,3
+Co. Offaly,Mid-floor apartment,1919-1945,2,5,3
+Co. Mayo,Maisonette,1946-1960,3,3,2
+Co. Donegal,Basement Dwelling,2011+,7,8,0
+Co. Leitrim,Basement Dwelling,1961-1980,4,1,0
+Co. Dublin,End of terrace house,1961-1980,4,8264,690
+Co. Waterford,Detached house,1961-1980,4,2025,220
+Co. Kildare,Top-floor apartment,2001-2010,6,1748,41
+Co. Limerick,Detached house,2011+,7,1885,0
+Co. Kildare,Semi-detached house,1961-1980,4,3316,253
+Co. Dublin,Mid-terrace house,1919-1945,2,9918,1686
+Co. Kildare,End of terrace house,2011+,7,2543,0
+Co. Louth,Semi-detached house,1919-1945,2,422,159
+Co. Cork,Detached house,2001-2010,6,12340,30
+Co. Longford,Detached house,1981-2000,5,1143,115
+Co. Donegal,Mid-terrace house,1946-1960,3,258,63
+Co. Donegal,Detached house,pre-1919,1,2104,1233
+Co. Cavan,Detached house,1961-1980,4,1455,242
+Co. Wexford,Detached house,1981-2000,5,7045,160
+Co. Mayo,Ground-floor apartment,1981-2000,5,205,12
+Co. Cork,Detached house,1961-1980,4,9286,1064
+Co. Roscommon,Semi-detached house,2001-2010,6,2314,19
+Co. Kildare,Ground-floor apartment,2001-2010,6,1798,22
+Co. Mayo,Detached house,1946-1960,3,1517,585
+Co. Kildare,Detached house,pre-1919,1,838,323
+Co. Westmeath,Semi-detached house,1981-2000,5,2132,95
+Co. Westmeath,Top-floor apartment,2001-2010,6,673,23
+Co. Clare,Mid-terrace house,2001-2010,6,694,5
+Co. Waterford,End of terrace house,1919-1945,2,269,56
+Co. Waterford,Mid-floor apartment,pre-1919,1,302,59
+Co. Kildare,Detached house,2011+,7,2919,0
+Co. Wicklow,Semi-detached house,pre-1919,1,510,199
+Co. Westmeath,Mid-floor apartment,1919-1945,2,11,4
+Co. Cork,End of terrace house,1919-1945,2,794,251
+Co. Limerick,Mid-terrace house,pre-1919,1,849,328
+Co. Louth,Semi-detached house,1961-1980,4,1857,158
+Co. Clare,Mid-terrace house,1981-2000,5,655,18
+Co. Tipperary,Mid-terrace house,1946-1960,3,597,136
+Co. Laois,Detached house,2001-2010,6,2483,18
+Co. Carlow,Mid-terrace house,1919-1945,2,184,48
+Co. Carlow,End of terrace house,2001-2010,6,412,0
+Co. Mayo,Detached house,2011+,7,2163,2
+Co. Kerry,Maisonette,2011+,7,5,0
+Co. Tipperary,Semi-detached house,1981-2000,5,2575,142
+Co. Westmeath,Mid-terrace house,1981-2000,5,217,18
+Co. Longford,End of terrace house,2001-2010,6,271,0
+Co. Sligo,Semi-detached house,1981-2000,5,1603,57
+Co. Limerick,Semi-detached house,1919-1945,2,573,142
+Co. Kildare,Top-floor apartment,1981-2000,5,601,75
+Co. Louth,End of terrace house,1946-1960,3,282,63
+Co. Laois,Top-floor apartment,2001-2010,6,398,20
+Co. Tipperary,End of terrace house,1946-1960,3,262,81
+Co. Clare,Mid-terrace house,1961-1980,4,1082,83
+Co. Sligo,End of terrace house,2001-2010,6,289,3
+Co. Donegal,Mid-terrace house,1919-1945,2,175,69
+Co. Clare,Maisonette,2001-2010,6,76,3
+Co. Kerry,Top-floor apartment,2001-2010,6,606,11
+Co. Offaly,Top-floor apartment,2001-2010,6,252,17
+Co. Kerry,Top-floor apartment,1981-2000,5,380,39
+Co. Carlow,End of terrace house,1961-1980,4,164,24
+Co. Wicklow,Mid-floor apartment,2001-2010,6,681,4
+Co. Tipperary,End of terrace house,1919-1945,2,305,123
+Co. Kilkenny,Mid-terrace house,1919-1945,2,267,67
+Co. Roscommon,Mid-terrace house,2001-2010,6,437,3
+Co. Tipperary,End of terrace house,1981-2000,5,505,46
+Co. Donegal,Top-floor apartment,2001-2010,6,741,43
+Co. Kildare,End of terrace house,1919-1945,2,77,28
+Co. Louth,Top-floor apartment,1919-1945,2,46,20
+Co. Kilkenny,Semi-detached house,pre-1919,1,176,78
+Co. Roscommon,Mid-terrace house,1919-1945,2,83,30
+Co. Offaly,Detached house,1919-1945,2,528,247
+Co. Kildare,End of terrace house,1946-1960,3,118,32
+Co. Carlow,Maisonette,2001-2010,6,43,0
+Co. Louth,Maisonette,2001-2010,6,137,0
+Co. Longford,Top-floor apartment,pre-1919,1,37,22
+Co. Cavan,End of terrace house,pre-1919,1,60,38
+Co. Clare,Ground-floor apartment,pre-1919,1,54,13
+Co. Clare,Ground-floor apartment,1961-1980,4,97,29
+Co. Laois,Semi-detached house,1946-1960,3,148,45
+Co. Longford,Mid-floor apartment,pre-1919,1,5,1
+Co. Meath,Top-floor apartment,pre-1919,1,90,55
+Co. Wexford,Maisonette,1981-2000,5,35,5
+Co. Wexford,Mid-terrace house,2011+,7,779,0
+Co. Wicklow,Maisonette,1919-1945,2,10,8
+Co. Limerick,Ground-floor apartment,1961-1980,4,51,9
+Co. Tipperary,Maisonette,1981-2000,5,79,36
+Co. Roscommon,Maisonette,pre-1919,1,13,9
+Co. Waterford,Mid-terrace house,2011+,7,396,0
+Co. Galway,Maisonette,2011+,7,212,0
+Co. Longford,Top-floor apartment,1919-1945,2,8,3
+Co. Galway,End of terrace house,2011+,7,759,0
+Co. Limerick,Maisonette,1919-1945,2,7,5
+Co. Clare,Basement Dwelling,pre-1919,1,1,1
+Co. Mayo,Ground-floor apartment,1919-1945,2,41,17
+Co. Cork,Top-floor apartment,2011+,7,791,1
+Co. Louth,Ground-floor apartment,1919-1945,2,29,6
+Co. Kildare,Maisonette,2011+,7,695,0
+Co. Limerick,Maisonette,2011+,7,68,0
+Co. Louth,Top-floor apartment,2011+,7,364,0
+Co. Laois,Ground-floor apartment,2011+,7,145,0
+Co. Laois,End of terrace house,2011+,7,504,0
+Co. Monaghan,Top-floor apartment,1961-1980,4,21,6
+Co. Sligo,Mid-floor apartment,2011+,7,47,1
+Co. Laois,Mid-floor apartment,2011+,7,126,0
+Co. Sligo,Ground-floor apartment,1919-1945,2,16,10
+Co. Monaghan,Maisonette,1981-2000,5,5,0
+Co. Longford,Maisonette,1919-1945,2,1,0
+Co. Leitrim,End of terrace house,1946-1960,3,19,9
+Co. Kildare,Maisonette,1946-1960,3,8,2
+Co. Offaly,Basement Dwelling,2001-2010,6,1,0
+Co. Waterford,Detached house,1981-2000,5,3628,54
+Co. Longford,Detached house,1961-1980,4,1031,195
+Co. Cork,End of terrace house,1946-1960,3,1116,280
+Co. Wicklow,Mid-terrace house,1946-1960,3,248,46
+Co. Donegal,Ground-floor apartment,2001-2010,6,545,16
+Co. Dublin,Semi-detached house,1919-1945,2,7112,1438
+Co. Limerick,Detached house,1961-1980,4,3664,479
+Co. Wicklow,Mid-terrace house,1981-2000,5,948,11
+Co. Carlow,Semi-detached house,2001-2010,6,2058,11
+Co. Clare,End of terrace house,1981-2000,5,437,33
+Co. Dublin,Mid-floor apartment,1946-1960,3,608,84
+Co. Wicklow,Maisonette,1961-1980,4,13,3
+Co. Louth,Semi-detached house,2011+,7,3680,0
+Co. Waterford,Detached house,2001-2010,6,2979,21
+Co. Dublin,Detached house,pre-1919,1,1658,561
+Co. Galway,Mid-terrace house,2001-2010,6,1956,2
+Co. Cork,Ground-floor apartment,2001-2010,6,2640,22
+Co. Wicklow,Detached house,pre-1919,1,1372,544
+Co. Waterford,Mid-terrace house,1961-1980,4,886,37
+Co. Carlow,Mid-terrace house,2001-2010,6,565,4
+Co. Kilkenny,Ground-floor apartment,pre-1919,1,53,24
+Co. Limerick,Top-floor apartment,2001-2010,6,1485,38
+Co. Clare,End of terrace house,2001-2010,6,462,4
+Co. Cavan,Top-floor apartment,pre-1919,1,137,83
+Co. Longford,Detached house,1919-1945,2,395,211
+Co. Sligo,End of terrace house,1981-2000,5,257,21
+Co. Limerick,Mid-floor apartment,1981-2000,5,771,31
+Co. Roscommon,Top-floor apartment,2001-2010,6,284,16
+Co. Laois,Mid-terrace house,1981-2000,5,143,10
+Co. Meath,Top-floor apartment,1961-1980,4,29,18
+Co. Meath,Mid-terrace house,pre-1919,1,205,91
+Co. Kerry,Mid-terrace house,1981-2000,5,480,35
+Co. Limerick,Top-floor apartment,1981-2000,5,669,35
+Co. Kerry,Mid-terrace house,1946-1960,3,414,78
+Co. Sligo,Detached house,2011+,7,798,1
+Co. Clare,Semi-detached house,1919-1945,2,189,72
+Co. Kerry,Maisonette,1981-2000,5,63,12
+Co. Laois,Detached house,2011+,7,1260,0
+Co. Leitrim,Semi-detached house,1919-1945,2,52,28
+Co. Wexford,Mid-floor apartment,1919-1945,2,14,10
+Co. Kilkenny,Semi-detached house,1946-1960,3,240,76
+Co. Waterford,Semi-detached house,1919-1945,2,229,59
+Co. Roscommon,Mid-floor apartment,2001-2010,6,100,0
+Co. Donegal,End of terrace house,1946-1960,3,136,32
+Co. Carlow,Detached house,1961-1980,4,978,155
+Co. Sligo,Detached house,pre-1919,1,971,485
+Co. Laois,End of terrace house,1961-1980,4,121,37
+Co. Kildare,End of terrace house,1961-1980,4,571,60
+Co. Donegal,End of terrace house,1919-1945,2,91,47
+Co. Limerick,End of terrace house,1981-2000,5,686,29
+Co. Meath,Ground-floor apartment,1961-1980,4,59,16
+Co. Westmeath,End of terrace house,1981-2000,5,156,37
+Co. Longford,Mid-terrace house,1919-1945,2,59,23
+Co. Cavan,End of terrace house,1919-1945,2,54,25
+Co. Westmeath,End of terrace house,2001-2010,6,400,5
+Co. Cavan,Maisonette,2001-2010,6,68,4
+Co. Carlow,Detached house,1919-1945,2,360,169
+Co. Kerry,Mid-floor apartment,pre-1919,1,69,39
+Co. Meath,Maisonette,1981-2000,5,83,2
+Co. Monaghan,Semi-detached house,2011+,7,682,0
+Co. Monaghan,Mid-terrace house,2011+,7,131,0
+Co. Mayo,Top-floor apartment,pre-1919,1,111,61
+Co. Wexford,Ground-floor apartment,pre-1919,1,94,56
+Co. Sligo,Maisonette,2001-2010,6,142,1
+Co. Westmeath,Maisonette,2001-2010,6,146,2
+Co. Sligo,Maisonette,1919-1945,2,2,1
+Co. Laois,Semi-detached house,pre-1919,1,214,84
+Co. Kilkenny,Mid-terrace house,2011+,7,349,0
+Co. Cork,Mid-floor apartment,1961-1980,4,102,3
+Co. Meath,End of terrace house,pre-1919,1,72,36
+Co. Wexford,Maisonette,2001-2010,6,52,2
+Co. Offaly,Ground-floor apartment,1946-1960,3,4,2
+Co. Offaly,Top-floor apartment,1946-1960,3,3,3
+Co. Westmeath,Top-floor apartment,pre-1919,1,88,53
+Co. Galway,Maisonette,pre-1919,1,31,22
+Co. Clare,Maisonette,pre-1919,1,24,13
+Co. Leitrim,Mid-terrace house,1919-1945,2,59,19
+Co. Monaghan,Ground-floor apartment,1981-2000,5,42,1
+Co. Kildare,Basement Dwelling,1961-1980,4,1,0
+Co. Sligo,Ground-floor apartment,1946-1960,3,12,3
+Co. Mayo,Ground-floor apartment,2011+,7,38,0
+Co. Leitrim,Mid-terrace house,1946-1960,3,45,9
+Co. Offaly,Semi-detached house,2011+,7,1044,0
+Co. Monaghan,Ground-floor apartment,1946-1960,3,11,6
+Co. Galway,Mid-terrace house,2011+,7,776,0
+Co. Louth,Maisonette,2011+,7,307,0
+Co. Louth,Top-floor apartment,1946-1960,3,25,10
+Co. Donegal,Ground-floor apartment,2011+,7,147,0
+Co. Wexford,Basement Dwelling,2001-2010,6,5,0
+Co. Roscommon,Mid-terrace house,2011+,7,43,0
+Co. Louth,Basement Dwelling,pre-1919,1,4,2
+Co. Tipperary,Maisonette,2011+,7,16,0
+Co. Laois,Mid-floor apartment,1919-1945,2,8,4
+Co. Cavan,Basement Dwelling,2001-2010,6,8,0
+Co. Westmeath,Maisonette,1946-1960,3,5,2
+Co. Louth,Maisonette,1919-1945,2,1,0
+Co. Clare,Maisonette,2011+,7,1,0
+Co. Cork,Basement Dwelling,1961-1980,4,2,1
+Co. Westmeath,Mid-floor apartment,1946-1960,3,1,0
+Co. Dublin,Top-floor apartment,2011+,7,10339,1
+Co. Longford,Detached house,pre-1919,1,612,342
+Co. Dublin,Top-floor apartment,1961-1980,4,2176,505
+Co. Louth,Mid-terrace house,1919-1945,2,841,232
+Co. Donegal,Detached house,2001-2010,6,7677,80
+Co. Roscommon,Detached house,1981-2000,5,2040,114
+Co. Tipperary,Detached house,1946-1960,3,1255,432
+Co. Waterford,Mid-floor apartment,2001-2010,6,877,4
+Co. Louth,End of terrace house,1981-2000,5,611,3
+Co. Kilkenny,Top-floor apartment,2001-2010,6,377,7
+Co. Kilkenny,Detached house,1946-1960,3,479,179
+Co. Louth,Detached house,2001-2010,6,2791,7
+Co. Limerick,Detached house,pre-1919,1,1888,874
+Co. Longford,Ground-floor apartment,1981-2000,5,42,8
+Co. Dublin,Ground-floor apartment,2001-2010,6,14128,112
+Co. Cork,Semi-detached house,pre-1919,1,1291,512
+Co. Waterford,End of terrace house,2011+,7,268,0
+Co. Wicklow,Top-floor apartment,1946-1960,3,50,31
+Co. Cavan,Semi-detached house,2011+,7,585,0
+Co. Cork,End of terrace house,2011+,7,2731,0
+Co. Kilkenny,Semi-detached house,2001-2010,6,1811,11
+Co. Donegal,Semi-detached house,pre-1919,1,338,186
+Co. Sligo,Detached house,1981-2000,5,2516,97
+Co. Meath,Semi-detached house,1919-1945,2,194,77
+Co. Limerick,End of terrace house,1961-1980,4,866,95
+Co. Laois,Semi-detached house,1981-2000,5,1165,87
+Co. Cavan,End of terrace house,1981-2000,5,163,3
+Co. Cork,Top-floor apartment,1961-1980,4,416,50
+Co. Louth,Semi-detached house,pre-1919,1,299,139
+Co. Wicklow,End of terrace house,1981-2000,5,520,39
+Co. Waterford,Semi-detached house,2011+,7,2794,0
+Co. Wexford,Detached house,1919-1945,2,875,373
+Co. Laois,Detached house,1946-1960,3,353,148
+Co. Kilkenny,End of terrace house,1981-2000,5,264,11
+Co. Kilkenny,Semi-detached house,1919-1945,2,187,56
+Co. Limerick,Ground-floor apartment,1946-1960,3,57,13
+Co. Kilkenny,End of terrace house,1946-1960,3,166,41
+Co. Cavan,Top-floor apartment,2001-2010,6,327,13
+Co. Limerick,End of terrace house,pre-1919,1,286,127
+Co. Monaghan,Detached house,pre-1919,1,696,337
+Co. Sligo,Mid-floor apartment,1981-2000,5,181,5
+Co. Roscommon,Top-floor apartment,1946-1960,3,10,4
+Co. Kildare,Mid-terrace house,1919-1945,2,195,81
+Co. Laois,Semi-detached house,1919-1945,2,210,96
+Co. Kilkenny,Top-floor apartment,1961-1980,4,10,4
+Co. Galway,End of terrace house,1961-1980,4,415,75
+Co. Limerick,Mid-floor apartment,1961-1980,4,34,1
+Co. Sligo,End of terrace house,1919-1945,2,144,63
+Co. Kerry,Maisonette,1919-1945,2,8,6
+Co. Kildare,Maisonette,1981-2000,5,84,9
+Co. Sligo,Semi-detached house,pre-1919,1,97,46
+Co. Monaghan,Top-floor apartment,2001-2010,6,172,12
+Co. Westmeath,Top-floor apartment,1981-2000,5,343,17
+Co. Tipperary,Mid-floor apartment,1919-1945,2,40,13
+Co. Kildare,Top-floor apartment,2011+,7,895,0
+Co. Cavan,End of terrace house,1946-1960,3,52,20
+Co. Carlow,Top-floor apartment,1981-2000,5,191,17
+Co. Waterford,Maisonette,1961-1980,4,6,3
+Co. Sligo,End of terrace house,2011+,7,155,0
+Co. Roscommon,Ground-floor apartment,1919-1945,2,13,5
+Co. Monaghan,Mid-floor apartment,pre-1919,1,55,33
+Co. Cavan,Maisonette,1981-2000,5,17,1
+Co. Monaghan,Semi-detached house,1946-1960,3,100,29
+Co. Westmeath,Maisonette,1981-2000,5,47,4
+Co. Waterford,Mid-floor apartment,1919-1945,2,30,4
+Co. Wicklow,Mid-floor apartment,1919-1945,2,9,4
+Co. Laois,Top-floor apartment,1946-1960,3,14,6
+Co. Laois,Ground-floor apartment,1946-1960,3,13,7
+Co. Louth,Maisonette,1981-2000,5,30,2
+Co. Waterford,Maisonette,1946-1960,3,5,2
+Co. Leitrim,End of terrace house,2011+,7,34,0
+Co. Clare,Mid-floor apartment,1946-1960,3,23,12
+Co. Laois,Top-floor apartment,2011+,7,121,0
+Co. Cavan,Ground-floor apartment,2011+,7,26,0
+Co. Monaghan,Ground-floor apartment,2011+,7,24,0
+Co. Sligo,Maisonette,2011+,7,6,0
+Co. Longford,Top-floor apartment,1961-1980,4,9,5
+Co. Leitrim,Mid-floor apartment,1961-1980,4,1,0
+Co. Cork,Basement Dwelling,pre-1919,1,20,10
+Co. Louth,Basement Dwelling,1961-1980,4,2,2
+Co. Wicklow,Basement Dwelling,2001-2010,6,1,0
+Co. Offaly,Ground-floor apartment,1919-1945,2,18,9
+Co. Carlow,Maisonette,1981-2000,5,8,0
+Co. Monaghan,Mid-floor apartment,1961-1980,4,4,0
+Co. Cavan,Mid-floor apartment,1946-1960,3,1,1
+Co. Wicklow,Maisonette,1946-1960,3,1,1
+Co. Tipperary,Detached house,1961-1980,4,3355,481
+Co. Longford,Mid-terrace house,1946-1960,3,67,7
+Co. Offaly,Detached house,2001-2010,6,2167,15
+Co. Dublin,Ground-floor apartment,1981-2000,5,7451,648
+Co. Cork,Detached house,1981-2000,5,15112,186
+Co. Meath,Detached house,2001-2010,6,4843,10
+Co. Cork,End of terrace house,1961-1980,4,1756,177
+Co. Sligo,Detached house,2001-2010,6,2354,22
+Co. Sligo,Detached house,1919-1945,2,730,359
+Co. Donegal,Detached house,1961-1980,4,3814,900
+Co. Roscommon,Detached house,1946-1960,3,777,345
+Co. Cork,Detached house,pre-1919,1,5298,2366
+Co. Kilkenny,Mid-terrace house,pre-1919,1,324,138
+Co. Westmeath,Detached house,1961-1980,4,1827,284
+Co. Carlow,Detached house,pre-1919,1,698,327
+Co. Monaghan,Detached house,2011+,7,880,0
+Co. Waterford,Top-floor apartment,pre-1919,1,256,104
+Co. Louth,Detached house,1981-2000,5,3419,24
+Co. Louth,Detached house,pre-1919,1,788,336
+Co. Tipperary,Top-floor apartment,1946-1960,3,29,14
+Co. Westmeath,Mid-terrace house,1961-1980,4,301,44
+Co. Galway,Ground-floor apartment,1946-1960,3,49,27
+Co. Dublin,Mid-floor apartment,2011+,7,36382,0
+Co. Sligo,Top-floor apartment,1919-1945,2,21,12
+Co. Kilkenny,Semi-detached house,1981-2000,5,1306,45
+Co. Louth,Detached house,2011+,7,1688,1
+Co. Westmeath,Detached house,1919-1945,2,658,299
+Co. Limerick,Mid-terrace house,2001-2010,6,1352,5
+Co. Mayo,Ground-floor apartment,2001-2010,6,483,12
+Co. Louth,End of terrace house,1961-1980,4,741,59
+Co. Offaly,Detached house,1961-1980,4,1537,285
+Co. Galway,Mid-floor apartment,1981-2000,5,742,22
+Co. Carlow,Mid-terrace house,1946-1960,3,201,45
+Co. Donegal,Semi-detached house,1919-1945,2,211,114
+Co. Donegal,Semi-detached house,2011+,7,978,0
+Co. Meath,Mid-terrace house,1981-2000,5,339,8
+Co. Longford,Detached house,1946-1960,3,267,104
+Co. Galway,End of terrace house,pre-1919,1,149,72
+Co. Wexford,Mid-floor apartment,pre-1919,1,169,66
+Co. Limerick,Maisonette,pre-1919,1,42,22
+Co. Donegal,Top-floor apartment,1981-2000,5,308,34
+Co. Kerry,End of terrace house,pre-1919,1,100,45
+Co. Kerry,Mid-terrace house,pre-1919,1,377,148
+Co. Kildare,Top-floor apartment,1919-1945,2,35,19
+Co. Wexford,Maisonette,pre-1919,1,36,26
+Co. Kerry,End of terrace house,1961-1980,4,229,41
+Co. Offaly,Maisonette,1981-2000,5,22,2
+Co. Wexford,Ground-floor apartment,1981-2000,5,311,29
+Co. Galway,Ground-floor apartment,2011+,7,557,0
+Co. Kilkenny,Top-floor apartment,pre-1919,1,84,43
+Co. Mayo,Mid-terrace house,1919-1945,2,379,137
+Co. Offaly,Detached house,2011+,7,1032,0
+Co. Clare,Mid-floor apartment,1961-1980,4,147,49
+Co. Dublin,Basement Dwelling,pre-1919,1,171,87
+Co. Laois,End of terrace house,pre-1919,1,63,30
+Co. Offaly,End of terrace house,1919-1945,2,81,41
+Co. Leitrim,Mid-floor apartment,pre-1919,1,11,4
+Co. Limerick,Top-floor apartment,1946-1960,3,51,9
+Co. Wicklow,End of terrace house,2011+,7,1462,0
+Co. Louth,Ground-floor apartment,2011+,7,567,0
+Co. Leitrim,Maisonette,1981-2000,5,9,0
+Co. Kerry,Ground-floor apartment,2011+,7,246,0
+Co. Roscommon,Mid-terrace house,pre-1919,1,146,79
+Co. Laois,Maisonette,1961-1980,4,11,9
+Co. Laois,Top-floor apartment,1919-1945,2,23,16
+Co. Kilkenny,Ground-floor apartment,1961-1980,4,31,7
+Co. Clare,Top-floor apartment,1919-1945,2,26,11
+Co. Dublin,Basement Dwelling,2001-2010,6,22,0
+Co. Roscommon,End of terrace house,1961-1980,4,14,3
+Co. Mayo,Mid-floor apartment,1961-1980,4,8,4
+Co. Meath,Top-floor apartment,1946-1960,3,8,5
+Co. Tipperary,End of terrace house,2011+,7,376,0
+Co. Roscommon,End of terrace house,2011+,7,52,0
+Co. Offaly,Top-floor apartment,1919-1945,2,20,10
+Co. Tipperary,Ground-floor apartment,2011+,7,73,0
+Co. Louth,Mid-floor apartment,1961-1980,4,18,1
+Co. Laois,Maisonette,1946-1960,3,1,0
+Co. Carlow,Maisonette,1919-1945,2,2,2
+Co. Carlow,Top-floor apartment,1946-1960,3,8,5
+Co. Leitrim,Top-floor apartment,1946-1960,3,1,1
+Co. Cavan,Mid-floor apartment,2011+,7,1,0
+Co. Roscommon,Maisonette,1946-1960,3,1,1
+Co. Dublin,End of terrace house,2011+,7,10745,0
+Co. Dublin,Mid-terrace house,1981-2000,5,13438,99
+Co. Meath,Semi-detached house,2011+,7,7576,0
+Co. Meath,Semi-detached house,2001-2010,6,6176,16
+Co. Kerry,Semi-detached house,1981-2000,5,2719,150
+Co. Roscommon,Detached house,1961-1980,4,1390,288
+Co. Roscommon,Detached house,pre-1919,1,1105,635
+Co. Westmeath,Ground-floor apartment,2001-2010,6,682,6
+Co. Tipperary,Ground-floor apartment,2001-2010,6,291,7
+Co. Kildare,Semi-detached house,2001-2010,6,5098,3
+Co. Meath,Top-floor apartment,1981-2000,5,290,27
+Co. Kildare,Detached house,1981-2000,5,6196,71
+Co. Tipperary,Detached house,2001-2010,6,4897,47
+Co. Tipperary,Top-floor apartment,1981-2000,5,172,23
+Co. Dublin,Mid-floor apartment,pre-1919,1,2654,974
+Co. Westmeath,Semi-detached house,2001-2010,6,2927,28
+Co. Westmeath,Detached house,2001-2010,6,2227,27
+Co. Kerry,Detached house,2011+,7,2014,3
+Co. Carlow,Semi-detached house,1961-1980,4,782,102
+Co. Wexford,Detached house,1961-1980,4,2859,492
+Co. Galway,End of terrace house,2001-2010,6,1260,11
+Co. Limerick,End of terrace house,1919-1945,2,464,123
+Co. Clare,Top-floor apartment,2001-2010,6,597,19
+Co. Carlow,End of terrace house,1981-2000,5,316,5
+Co. Tipperary,Semi-detached house,2011+,7,997,1
+Co. Roscommon,Semi-detached house,1946-1960,3,134,57
+Co. Meath,Semi-detached house,1961-1980,4,1958,198
+Co. Tipperary,Ground-floor apartment,1961-1980,4,50,16
+Co. Mayo,Mid-terrace house,2001-2010,6,586,3
+Co. Monaghan,Detached house,1946-1960,3,270,80
+Co. Galway,Mid-terrace house,pre-1919,1,455,174
+Co. Waterford,Detached house,1919-1945,2,539,201
+Co. Tipperary,Semi-detached house,1961-1980,4,1599,209
+Co. Kilkenny,Mid-terrace house,1961-1980,4,355,25
+Co. Monaghan,Mid-terrace house,1961-1980,4,294,18
+Co. Louth,Detached house,1946-1960,3,585,155
+Co. Laois,Semi-detached house,1961-1980,4,524,134
+Co. Wicklow,Ground-floor apartment,1981-2000,5,320,30
+Co. Westmeath,Mid-floor apartment,2011+,7,77,0
+Co. Offaly,Top-floor apartment,pre-1919,1,118,77
+Co. Mayo,Mid-terrace house,2011+,7,146,0
+Co. Longford,Semi-detached house,1961-1980,4,205,40
+Co. Leitrim,End of terrace house,1919-1945,2,39,17
+Co. Donegal,Semi-detached house,1961-1980,4,616,135
+Co. Kilkenny,Semi-detached house,1961-1980,4,769,95
+Co. Limerick,Ground-floor apartment,1981-2000,5,496,29
+Co. Dublin,Maisonette,2011+,7,2947,0
+Co. Tipperary,End of terrace house,2001-2010,6,602,14
+Co. Mayo,Maisonette,2001-2010,6,60,5
+Co. Mayo,Maisonette,1981-2000,5,47,3
+Co. Wexford,Mid-terrace house,1946-1960,3,282,72
+Co. Wexford,Semi-detached house,1919-1945,2,299,114
+Co. Wexford,Ground-floor apartment,1961-1980,4,67,14
+Co. Louth,Ground-floor apartment,1981-2000,5,227,14
+Co. Mayo,Mid-floor apartment,1981-2000,5,180,9
+Co. Donegal,End of terrace house,pre-1919,1,215,110
+Co. Donegal,End of terrace house,2001-2010,6,373,6
+Co. Roscommon,Mid-terrace house,1946-1960,3,29,10
+Co. Meath,End of terrace house,2011+,7,2536,0
+Co. Cork,Top-floor apartment,pre-1919,1,887,450
+Co. Clare,End of terrace house,pre-1919,1,114,70
+Co. Wexford,End of terrace house,1919-1945,2,189,66
+Co. Kildare,Mid-floor apartment,1919-1945,2,10,6
+Co. Monaghan,Mid-terrace house,1946-1960,3,157,29
+Co. Louth,Basement Dwelling,2001-2010,6,3,0
+Co. Mayo,Mid-floor apartment,1946-1960,3,16,2
+Co. Mayo,Top-floor apartment,1946-1960,3,30,17
+Co. Monaghan,Top-floor apartment,pre-1919,1,97,58
+Co. Meath,Mid-floor apartment,2011+,7,453,0
+Co. Carlow,End of terrace house,pre-1919,1,61,31
+Co. Westmeath,Mid-floor apartment,pre-1919,1,38,20
+Co. Wicklow,Maisonette,1981-2000,5,119,9
+Co. Leitrim,Ground-floor apartment,1981-2000,5,53,6
+Co. Cavan,Maisonette,pre-1919,1,39,27
+Co. Cork,Ground-floor apartment,2011+,7,1006,0
+Co. Carlow,Mid-floor apartment,1981-2000,5,79,4
+Co. Roscommon,Maisonette,2001-2010,6,40,0
+Co. Clare,Top-floor apartment,2011+,7,93,0
+Co. Roscommon,Top-floor apartment,1919-1945,2,23,15
+Co. Meath,Maisonette,pre-1919,1,15,11
+Co. Donegal,Mid-floor apartment,1961-1980,4,4,2
+Co. Leitrim,Ground-floor apartment,pre-1919,1,17,8
+Co. Sligo,End of terrace house,pre-1919,1,50,25
+Co. Westmeath,Mid-floor apartment,1961-1980,4,20,7
+Co. Leitrim,Ground-floor apartment,1946-1960,3,9,7
+Co. Leitrim,Mid-terrace house,2011+,7,21,0
+Co. Laois,Top-floor apartment,1961-1980,4,16,3
+Co. Sligo,Top-floor apartment,2011+,7,75,0
+Co. Kerry,Mid-floor apartment,1961-1980,4,20,3
+Co. Meath,Mid-floor apartment,1919-1945,2,5,4
+Co. Wexford,Maisonette,1961-1980,4,12,2
+Co. Carlow,Mid-floor apartment,2011+,7,5,0
+Co. Laois,Mid-floor apartment,1946-1960,3,5,2
+Co. Clare,Basement Dwelling,1946-1960,3,1,1
+Co. Offaly,Maisonette,2011+,7,2,0
+Co. Kilkenny,Basement Dwelling,2001-2010,6,1,0
+Co. Waterford,End of terrace house,1961-1980,4,456,32
+Co. Kildare,Mid-floor apartment,2001-2010,6,891,3
+Co. Cork,End of terrace house,1981-2000,5,2540,60
+Co. Cork,Semi-detached house,2001-2010,6,11390,37
+Co. Dublin,Semi-detached house,2001-2010,6,7089,10
+Co. Wexford,Detached house,1946-1960,3,777,279
+Co. Mayo,Mid-terrace house,1961-1980,4,351,77
+Co. Meath,Semi-detached house,1981-2000,5,3784,83
+Co. Mayo,Detached house,1981-2000,5,5807,247
+Co. Cork,Top-floor apartment,1981-2000,5,1325,97
+Co. Dublin,Semi-detached house,pre-1919,1,2741,714
+Co. Longford,Detached house,2001-2010,6,1958,26
+Co. Offaly,Semi-detached house,1946-1960,3,254,86
+Co. Meath,Ground-floor apartment,2001-2010,6,1157,4
+Co. Dublin,Maisonette,1919-1945,2,97,33
+Co. Waterford,Top-floor apartment,2001-2010,6,605,21
+Co. Westmeath,Semi-detached house,1946-1960,3,357,102
+Co. Longford,Top-floor apartment,1981-2000,5,42,7
+Co. Dublin,Mid-terrace house,2001-2010,6,9721,2
+Co. Cork,Semi-detached house,1946-1960,3,3120,676
+Co. Offaly,Semi-detached house,1981-2000,5,1191,140
+Co. Limerick,Mid-terrace house,1946-1960,3,986,141
+Co. Carlow,Detached house,1981-2000,5,1835,45
+Co. Waterford,Mid-terrace house,2001-2010,6,923,0
+Co. Kilkenny,Ground-floor apartment,1981-2000,5,139,16
+Co. Leitrim,Mid-floor apartment,2001-2010,6,117,3
+Co. Mayo,Mid-floor apartment,2001-2010,6,410,9
+Co. Cork,Mid-terrace house,2011+,7,2929,0
+Co. Galway,Maisonette,2001-2010,6,451,10
+Co. Kilkenny,Detached house,2011+,7,1524,0
+Co. Carlow,Detached house,1946-1960,3,304,110
+Co. Westmeath,Top-floor apartment,2011+,7,99,0
+Co. Kerry,Ground-floor apartment,1981-2000,5,343,39
+Co. Donegal,Detached house,1919-1945,2,836,476
+Co. Sligo,Top-floor apartment,2001-2010,6,638,18
+Co. Mayo,End of terrace house,2011+,7,142,0
+Co. Limerick,Mid-floor apartment,pre-1919,1,293,120
+Co. Limerick,Top-floor apartment,pre-1919,1,264,140
+Co. Carlow,Mid-terrace house,1981-2000,5,443,8
+Co. Kilkenny,Top-floor apartment,1919-1945,2,19,12
+Co. Galway,End of terrace house,1946-1960,3,151,37
+Co. Offaly,End of terrace house,1981-2000,5,117,18
+Co. Westmeath,Ground-floor apartment,1981-2000,5,243,14
+Co. Cork,Maisonette,1961-1980,4,138,12
+Co. Monaghan,Mid-terrace house,2001-2010,6,382,6
+Co. Kilkenny,Maisonette,pre-1919,1,32,20
+Co. Clare,Mid-terrace house,pre-1919,1,337,153
+Co. Wicklow,End of terrace house,pre-1919,1,203,88
+Co. Clare,Semi-detached house,2011+,7,1428,0
+Co. Meath,Maisonette,2001-2010,6,381,7
+Co. Carlow,Semi-detached house,1946-1960,3,193,51
+Co. Limerick,Ground-floor apartment,pre-1919,1,141,59
+Co. Clare,End of terrace house,1919-1945,2,87,38
+Co. Wicklow,Ground-floor apartment,1919-1945,2,35,10
+Co. Wicklow,Top-floor apartment,1919-1945,2,43,24
+Co. Tipperary,Maisonette,pre-1919,1,51,38
+Co. Cavan,Semi-detached house,1946-1960,3,171,54
+Co. Kildare,Ground-floor apartment,2011+,7,1423,0
+Co. Donegal,Ground-floor apartment,1961-1980,4,28,9
+Co. Donegal,Mid-floor apartment,pre-1919,1,54,37
+Co. Meath,Top-floor apartment,2011+,7,533,0
+Co. Roscommon,Mid-floor apartment,1981-2000,5,17,4
+Co. Cavan,Ground-floor apartment,pre-1919,1,46,22
+Co. Monaghan,Ground-floor apartment,1961-1980,4,25,6
+Co. Limerick,Ground-floor apartment,1919-1945,2,51,19
+Co. Sligo,Ground-floor apartment,1961-1980,4,21,3
+Co. Kerry,Basement Dwelling,1981-2000,5,3,0
+Co. Westmeath,Ground-floor apartment,pre-1919,1,42,24
+Co. Cavan,Top-floor apartment,1961-1980,4,19,10
+Co. Roscommon,End of terrace house,1946-1960,3,16,7
+Co. Monaghan,Maisonette,pre-1919,1,6,4
+Co. Sligo,Top-floor apartment,1946-1960,3,16,7
+Co. Carlow,Mid-terrace house,2011+,7,228,0
+Co. Meath,Maisonette,2011+,7,492,0
+Co. Monaghan,Maisonette,2001-2010,6,24,2
+Co. Limerick,Top-floor apartment,2011+,7,291,0
+Co. Meath,Ground-floor apartment,1919-1945,2,21,10
+Co. Donegal,Maisonette,2011+,7,97,0
+Co. Kerry,Mid-floor apartment,2011+,7,74,0
+Co. Westmeath,Mid-terrace house,2011+,7,510,0
+Co. Cavan,Top-floor apartment,2011+,7,14,0
+Co. Leitrim,Top-floor apartment,2011+,7,16,0
+Co. Leitrim,Ground-floor apartment,1919-1945,2,5,2
+Co. Westmeath,Ground-floor apartment,1919-1945,2,25,13
+Co. Longford,Mid-floor apartment,1961-1980,4,1,1
+Co. Westmeath,Basement Dwelling,1919-1945,2,2,0
+Co. Roscommon,Maisonette,1919-1945,2,1,1
+Co. Laois,Basement Dwelling,2001-2010,6,1,0
+Co. Longford,Mid-floor apartment,1946-1960,3,1,1
+Co. Kildare,Mid-terrace house,2001-2010,6,1954,11
+Co. Monaghan,Top-floor apartment,1946-1960,3,14,6
+Co. Dublin,Mid-terrace house,pre-1919,1,9902,2594
+Co. Cork,Semi-detached house,1981-2000,5,9417,117
+Co. Galway,Semi-detached house,1961-1980,4,2173,218
+Co. Waterford,Detached house,2011+,7,1394,0
+Co. Mayo,Detached house,pre-1919,1,1585,795
+Co. Meath,Mid-terrace house,1919-1945,2,118,41
+Co. Galway,Detached house,pre-1919,1,1842,923
+Co. Limerick,Detached house,1919-1945,2,1436,628
+Co. Westmeath,Detached house,pre-1919,1,977,437
+Co. Westmeath,Semi-detached house,1919-1945,2,241,110
+Co. Cork,Detached house,1946-1960,3,2468,780
+Co. Cork,Mid-terrace house,1961-1980,4,3533,175
+Co. Westmeath,Mid-floor apartment,1981-2000,5,216,18
+Co. Limerick,Mid-terrace house,1961-1980,4,1687,126
+Co. Tipperary,Semi-detached house,1946-1960,3,575,170
+Co. Offaly,Mid-terrace house,1961-1980,4,215,40
+Co. Kerry,Mid-floor apartment,2001-2010,6,485,10
+Co. Cork,Top-floor apartment,1919-1945,2,299,136
+Co. Waterford,End of terrace house,1981-2000,5,628,42
+Co. Waterford,Maisonette,1919-1945,2,5,3
+Co. Leitrim,Semi-detached house,1961-1980,4,118,20
+Co. Westmeath,Maisonette,pre-1919,1,26,17
+Co. Offaly,Maisonette,pre-1919,1,19,15
+Co. Kilkenny,Ground-floor apartment,1919-1945,2,16,8
+Co. Offaly,Top-floor apartment,1961-1980,4,14,10
+Co. Clare,End of terrace house,1946-1960,3,114,30
+Co. Sligo,Detached house,1961-1980,4,1434,193
+Co. Kilkenny,Mid-floor apartment,1919-1945,2,6,1
+Co. Longford,End of terrace house,1981-2000,5,76,8
+Co. Offaly,Semi-detached house,1961-1980,4,652,215
+Co. Louth,Ground-floor apartment,pre-1919,1,62,30
+Co. Tipperary,Mid-terrace house,1981-2000,5,691,39
+Co. Leitrim,Semi-detached house,1981-2000,5,512,94
+Co. Louth,Ground-floor apartment,1946-1960,3,22,6
+Co. Longford,Semi-detached house,1946-1960,3,105,42
+Co. Meath,End of terrace house,1981-2000,5,238,13
+Co. Roscommon,Ground-floor apartment,2001-2010,6,259,6
+Co. Longford,Detached house,2011+,7,345,0
+Co. Donegal,Detached house,1946-1960,3,692,292
+Co. Kilkenny,Mid-floor apartment,1981-2000,5,51,5
+Co. Clare,Semi-detached house,pre-1919,1,190,93
+Co. Cork,Top-floor apartment,1946-1960,3,131,58
+Co. Limerick,End of terrace house,2011+,7,554,0
+Co. Wicklow,Mid-floor apartment,1981-2000,5,85,4
+Co. Westmeath,Top-floor apartment,1961-1980,4,36,19
+Co. Longford,Mid-terrace house,1961-1980,4,152,15
+Co. Westmeath,Top-floor apartment,1946-1960,3,27,15
+Co. Cavan,Top-floor apartment,1919-1945,2,18,11
+Co. Westmeath,Detached house,2011+,7,1096,2
+Co. Roscommon,Top-floor apartment,1981-2000,5,49,9
+Co. Sligo,Mid-terrace house,2011+,7,159,0
+Co. Carlow,Ground-floor apartment,1961-1980,4,14,6
+Co. Kerry,Top-floor apartment,2011+,7,242,0
+Co. Roscommon,End of terrace house,pre-1919,1,55,32
+Co. Offaly,Mid-floor apartment,1946-1960,3,1,1
+Co. Donegal,Basement Dwelling,1981-2000,5,5,0
+Co. Galway,Top-floor apartment,1946-1960,3,44,28
+Co. Tipperary,Top-floor apartment,1961-1980,4,41,13
+Co. Roscommon,End of terrace house,1919-1945,2,39,17
+Co. Longford,Maisonette,2001-2010,6,44,0
+Co. Westmeath,Semi-detached house,2011+,7,972,0
+Co. Galway,Mid-floor apartment,2011+,7,515,0
+Co. Monaghan,Top-floor apartment,1919-1945,2,18,6
+Co. Wicklow,Ground-floor apartment,pre-1919,1,137,47
+Co. Mayo,Top-floor apartment,2011+,7,39,0
+Co. Cavan,Ground-floor apartment,1961-1980,4,19,5
+Co. Carlow,Top-floor apartment,1961-1980,4,8,5
+Co. Longford,End of terrace house,1919-1945,2,21,9
+Co. Longford,Maisonette,1981-2000,5,8,1
+Co. Clare,End of terrace house,2011+,7,128,0
+Co. Donegal,Top-floor apartment,2011+,7,119,0
+Co. Wicklow,Top-floor apartment,2011+,7,499,0
+Co. Laois,Mid-terrace house,2011+,7,462,0
+Co. Monaghan,Mid-floor apartment,2011+,7,24,0
+Co. Limerick,Mid-floor apartment,2011+,7,275,0
+Co. Roscommon,Mid-floor apartment,2011+,7,2,0
+Co. Wicklow,Basement Dwelling,2011+,7,6,0
+Co. Kilkenny,Maisonette,2011+,7,54,0
+Co. Laois,Maisonette,pre-1919,1,8,6
+Co. Meath,Basement Dwelling,pre-1919,1,3,2
+Co. Galway,Basement Dwelling,2001-2010,6,2,0
+Co. Waterford,Mid-floor apartment,1961-1980,4,7,1
+Co. Meath,Maisonette,1919-1945,2,2,1
+Co. Clare,Maisonette,1961-1980,4,6,1
+Co. Sligo,Mid-floor apartment,1946-1960,3,2,0
+Co. Carlow,Maisonette,2011+,7,1,1
+Co. Cavan,Mid-floor apartment,1919-1945,2,1,1
+Co. Meath,Maisonette,1946-1960,3,2,0
+Co. Kildare,End of terrace house,2001-2010,6,1036,6
+Co. Donegal,Detached house,1981-2000,5,6972,316
+Co. Waterford,Mid-terrace house,pre-1919,1,1301,404
+Co. Meath,Mid-terrace house,2001-2010,6,1985,2
+Co. Sligo,Mid-terrace house,1946-1960,3,133,31
+Co. Wexford,Semi-detached house,2011+,7,2904,1
+Co. Dublin,End of terrace house,2001-2010,6,5506,13
+Co. Donegal,Detached house,2011+,7,1984,2
+Co. Galway,Detached house,1961-1980,4,5706,950
+Co. Cavan,Ground-floor apartment,2001-2010,6,320,5
+Co. Louth,End of terrace house,1919-1945,2,314,102
+Co. Wicklow,Semi-detached house,1981-2000,5,3245,82
+Co. Cork,Semi-detached house,1919-1945,2,1763,477
+Co. Offaly,Detached house,1981-2000,5,2217,103
+Co. Offaly,Mid-terrace house,1919-1945,2,174,58
+Co. Dublin,Ground-floor apartment,1946-1960,3,829,193
+Co. Clare,Mid-terrace house,1919-1945,2,187,64
+Co. Cork,Semi-detached house,2011+,7,9090,0
+Co. Kerry,Detached house,1919-1945,2,1536,687
+Co. Kildare,Mid-terrace house,1981-2000,5,549,11
+Co. Meath,End of terrace house,1961-1980,4,331,53
+Co. Limerick,Semi-detached house,2001-2010,6,4090,56
+Co. Louth,End of terrace house,2001-2010,6,1038,0
+Co. Sligo,Mid-terrace house,2001-2010,6,485,0
+Co. Galway,Ground-floor apartment,2001-2010,6,2074,21
+Co. Waterford,Ground-floor apartment,1981-2000,5,377,12
+Co. Kerry,Mid-terrace house,2011+,7,337,1
+Co. Limerick,Mid-floor apartment,2001-2010,6,1729,15
+Co. Kilkenny,Detached house,1919-1945,2,445,177
+Co. Limerick,Semi-detached house,2011+,7,1964,0
+Co. Leitrim,Top-floor apartment,2001-2010,6,281,10
+Co. Kerry,Top-floor apartment,1961-1980,4,60,24
+Co. Monaghan,Semi-detached house,2001-2010,6,1485,8
+Co. Kilkenny,Detached house,1961-1980,4,1649,224
+Co. Sligo,Detached house,1946-1960,3,447,180
+Co. Meath,Detached house,1919-1945,2,1072,460
+Co. Clare,Top-floor apartment,pre-1919,1,110,51
+Co. Laois,Detached house,1919-1945,2,419,202
+Co. Louth,Top-floor apartment,2001-2010,6,740,9
+Co. Leitrim,End of terrace house,2001-2010,6,195,6
+Co. Donegal,Maisonette,2001-2010,6,227,4
+Co. Longford,Mid-floor apartment,2001-2010,6,213,4
+Co. Wexford,Mid-terrace house,1981-2000,5,796,21
+Co. Wexford,Ground-floor apartment,2001-2010,6,554,16
+Co. Kildare,Maisonette,2001-2010,6,333,1
+Co. Galway,Mid-terrace house,1919-1945,2,458,140
+Co. Limerick,End of terrace house,2001-2010,6,806,18
+Co. Donegal,Mid-terrace house,pre-1919,1,417,164
+Co. Kilkenny,Ground-floor apartment,2001-2010,6,348,4
+Co. Longford,Mid-terrace house,pre-1919,1,71,38
+Co. Waterford,Semi-detached house,1946-1960,3,417,73
+Co. Donegal,Mid-floor apartment,2001-2010,6,571,17
+Co. Meath,Semi-detached house,1946-1960,3,212,59
+Co. Meath,End of terrace house,1919-1945,2,56,26
+Co. Wicklow,Semi-detached house,1946-1960,3,533,108
+Co. Longford,Ground-floor apartment,2001-2010,6,250,3
+Co. Carlow,Top-floor apartment,2001-2010,6,325,10
+Co. Monaghan,Semi-detached house,1961-1980,4,301,41
+Co. Tipperary,Maisonette,2001-2010,6,99,1
+Co. Mayo,Semi-detached house,pre-1919,1,98,51
+Co. Kerry,Mid-terrace house,1919-1945,2,500,134
+Co. Monaghan,Detached house,1919-1945,2,337,156
+Co. Waterford,Top-floor apartment,1961-1980,4,43,13
+Co. Roscommon,Top-floor apartment,pre-1919,1,61,42
+Co. Cork,Basement Dwelling,1981-2000,5,3,0
+Co. Monaghan,End of terrace house,1919-1945,2,89,29
+Co. Westmeath,Top-floor apartment,1919-1945,2,28,17
+Co. Louth,Top-floor apartment,1961-1980,4,51,20
+Co. Laois,Semi-detached house,2011+,7,2206,3
+Co. Offaly,Mid-floor apartment,2001-2010,6,113,9
+Co. Monaghan,End of terrace house,2011+,7,142,0
+Co. Offaly,Ground-floor apartment,2001-2010,6,204,1
+Co. Leitrim,Detached house,2011+,7,240,1
+Co. Offaly,Ground-floor apartment,1961-1980,4,10,3
+Co. Mayo,Ground-floor apartment,1961-1980,4,56,17
+Co. Kildare,Top-floor apartment,1946-1960,3,42,25
+Co. Westmeath,End of terrace house,pre-1919,1,90,44
+Co. Kildare,Ground-floor apartment,pre-1919,1,57,15
+Co. Longford,End of terrace house,1961-1980,4,83,16
+Co. Galway,Maisonette,1919-1945,2,6,4
+Co. Carlow,End of terrace house,1946-1960,3,97,30
+Co. Tipperary,Ground-floor apartment,pre-1919,1,92,44
+Co. Roscommon,Top-floor apartment,1961-1980,4,8,5
+Co. Monaghan,Ground-floor apartment,1919-1945,2,11,6
+Co. Wexford,Basement Dwelling,1981-2000,5,1,0
+Co. Kildare,Mid-floor apartment,2011+,7,805,0
+Co. Longford,Ground-floor apartment,1961-1980,4,15,8
+Co. Carlow,Ground-floor apartment,1919-1945,2,10,2
+Co. Leitrim,Ground-floor apartment,1961-1980,4,19,11
+Co. Carlow,End of terrace house,2011+,7,203,0
+Co. Offaly,Top-floor apartment,2011+,7,57,0
+Co. Carlow,Ground-floor apartment,pre-1919,1,46,19
+Co. Roscommon,Maisonette,1981-2000,5,7,2
+Co. Clare,Basement Dwelling,2011+,7,7,0
+Co. Waterford,Ground-floor apartment,1946-1960,3,11,4
+Co. Galway,Basement Dwelling,1946-1960,3,1,1
+Co. Carlow,Top-floor apartment,2011+,7,22,4
+Co. Dublin,Basement Dwelling,1946-1960,3,7,4
+Co. Mayo,Basement Dwelling,1961-1980,4,2,1
