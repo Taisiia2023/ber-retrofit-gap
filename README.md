@@ -36,7 +36,7 @@ python scripts/03_clean.py
 ## 4. Key findings
 
  - **Older homes:** The older the home, the higher the share rated F or G. Among homes built before 1919, 43.1% are rated F or G — five times the national average (8.6%), while homes built after 2011 have almost none (0.0%).
-- **Dwelling type:** The main retrofit gap is in detached houses: 11.5% of 444,936 homes are rated F or G, which is approximately 51,000 homes. Mid-floor apartments have the lowest share (3.1%) because they have few exposed walls, so their heat loss is small.
+- **Dwelling type:** The main retrofit gap is in detached houses: 11.5% of 444,936 homes are rated F or G, which is 51,055 homes. Mid-floor apartments have the lowest share (3.1%) because they have few exposed walls, so their heat loss is small.
 - **Counties:** The top 5 counties with the highest share of homes rated F or G are rural counties in the Midlands and West. Their share is, on average, 1.7 times the national rate (14.5% vs 8.6%). Dublin is not on the list.
 - **Dublin hotspots:** Dublin 6 has the highest share of F/G homes among Dublin districts (18.7%), mainly because 32% of its homes (3,794 of 11,778) were built before 1919, compared with 6.7% nationally. Its old homes are not worse than elsewhere — there are simply more of them.
 
